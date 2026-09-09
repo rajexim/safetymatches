@@ -2,11 +2,14 @@ import React from 'react';
 import { Users, Mail, Phone, Globe, Shield, Award, Briefcase, CheckCircle2, Quote, Building2, Factory } from 'lucide-react';
 import ABOUT_DATA from '../config/about.json';
 import SmartImage from '../components/SmartImage';
-
-const MANAGEMENT_TEAM = ABOUT_DATA.managementTeam;
+import { MD_IMAGE_URL, useTeam } from '../hooks/useTeam';
 
 export default function OurTeamsPage({ onOpenRfq }) {
   const md = ABOUT_DATA.mdProfile;
+  const { team } = useTeam({
+    fallback: ABOUT_DATA.managementTeam,
+    skipDesignations: ['Managing Director'],
+  });
 
   return (
     <div className="py-12 lg:py-20 bg-slate-50">
@@ -34,7 +37,7 @@ export default function OurTeamsPage({ onOpenRfq }) {
           <div className="lg:col-span-4 flex flex-col items-center text-center">
             <div className="relative w-48 h-48 rounded-2xl overflow-hidden bg-slate-100 border-2 border-yellow-500 shadow-md mb-4">
               <SmartImage
-                src={md.image}
+                src={MD_IMAGE_URL}
                 alt={`${md.name}, ${md.role} of ${md.company}`}
                 sizes="192px"
                 decoding="async"
@@ -96,7 +99,7 @@ export default function OurTeamsPage({ onOpenRfq }) {
           <p className="text-xs text-slate-500 mb-8">Dedicated department leads handling B2B inquiries, production quality, purchasing, and port logistics.</p>
 
           <div className="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-3 xl:grid-cols-4 gap-6">
-            {MANAGEMENT_TEAM.map((member) => (
+            {team.map((member) => (
               <div key={member.name} className="p-5 rounded-2xl bg-slate-50 border border-slate-200 hover:border-amber-400 transition-all flex flex-col group shadow-xs">
                 <div>
                   <div className="relative w-full aspect-square rounded-xl overflow-hidden bg-slate-200 border border-slate-300 mb-4">
