@@ -1,0 +1,15 @@
+{
+  "name": "safetymatcheswebsite",
+  "compatibility_date": "2026-08-19",
+  "main": "./worker.js",
+  "assets": {
+    "directory": "./dist",
+    "binding": "ASSETS",
+    "not_found_handling": "single-page-application",
+    "run_worker_first": true
+  },
+  "vars": {
+    "MAILER_URL": "https://contact.rajexim.co.in/api/quote",
+    "MAILER_ORIGIN_IP": "139.59.74.108"
+  }
+}
