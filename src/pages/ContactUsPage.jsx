@@ -2,6 +2,7 @@ import React, { useState } from 'react';
 import { Mail, Phone, MapPin, Send, Clock, Globe, ShieldCheck, CheckCircle2 } from 'lucide-react';
 import { useLocale } from '../i18n/LocaleContext';
 import { submitInquiry } from '../lib/submitInquiry';
+import RecaptchaNotice from '../lib/RecaptchaNotice';
 
 export default function ContactUsPage({ onOpenRfq }) {
   const { t } = useLocale();
@@ -228,6 +229,7 @@ export default function ContactUsPage({ onOpenRfq }) {
                     <Send className="w-4 h-4" />
                     <span>{sending ? t('contact.sending') : t('contact.submit')}</span>
                   </button>
+                  <RecaptchaNotice />
                   {error ? (
                     <p className="text-xs text-red-600 bg-red-50 border border-red-200 rounded-xl px-3 py-2">{error}</p>
                   ) : null}

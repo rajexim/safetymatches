@@ -1,6 +1,7 @@
 import React, { useEffect, useState } from 'react';
 import { X, Send, CheckCircle2, Flame } from 'lucide-react';
 import { submitInquiry } from '../lib/submitInquiry';
+import RecaptchaNotice from '../lib/RecaptchaNotice';
 
 const PRODUCT_OPTIONS = [
   'Standard Wooden Matches',
@@ -213,6 +214,7 @@ export default function RfqModal({ isOpen, onClose, selectedProductName }) {
                   <Send className="w-4 h-4" />
                   <span>{sending ? 'Sending…' : 'Submit Inquiry to Factory Export Team'}</span>
                 </button>
+                <RecaptchaNotice />
               </div>
 
             </form>
