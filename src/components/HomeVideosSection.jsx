@@ -44,19 +44,19 @@ export default function HomeVideosSection({ onOpenRfq }) {
   };
 
   return (
-    <section id="our-videos" className="py-8 sm:py-10 bg-white relative border-t border-slate-200">
+    <section id="our-videos" className="py-10 sm:py-14 bg-white relative border-t border-slate-200">
       <div className="w-full max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
         
         {/* Section Heading */}
-        <div className="text-center max-w-3xl mx-auto mb-6 sm:mb-8">
-          <div className="inline-flex items-center gap-2 px-3.5 py-1.5 rounded-full bg-amber-50 text-amber-900 border border-amber-200 text-xs font-bold mb-3 shadow-2xs">
+        <div className="text-center max-w-3xl mx-auto mb-8 sm:mb-10">
+          <div className="inline-flex items-center gap-2 px-3 py-1 rounded-full bg-amber-50 text-amber-900 border border-amber-200 text-xs font-bold mb-2.5 shadow-2xs">
             <Video className="w-3.5 h-3.5 text-amber-600 shrink-0" />
             <span>Factory Tour & Video Showcase</span>
           </div>
-          <h2 className="text-3xl sm:text-4xl lg:text-5xl font-extrabold text-slate-900 tracking-tight font-heading">
+          <h2 className="text-2xl sm:text-3xl lg:text-4xl font-extrabold text-slate-900 tracking-tight font-heading">
             Our <span className="flame-gradient-text">Videos</span>
           </h2>
-          <p className="text-sm sm:text-base text-slate-600 mt-3 leading-relaxed max-w-xl mx-auto">
+          <p className="text-xs sm:text-sm text-slate-600 mt-2.5 leading-relaxed max-w-xl mx-auto">
             Watch our automated safety match manufacturing lines, precision chemical dipping, private label printing, and FCL container loading in Sivakasi.
           </p>
         </div>

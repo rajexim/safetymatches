@@ -48,37 +48,37 @@ export default function GlobalExportMarkets({ onOpenRfq }) {
     <section className="bg-white rounded-3xl border border-amber-200/90 shadow-xl overflow-hidden my-12">
       
       {/* 1. Header & Executive Overview */}
-      <div className="p-6 sm:p-8 lg:p-10 border-b border-slate-100 bg-gradient-to-b from-amber-50/30 via-white to-white">
-        <div className="flex flex-col lg:flex-row lg:items-end justify-between gap-6">
+      <div className="p-5 sm:p-6 lg:p-8 border-b border-slate-100 bg-gradient-to-b from-amber-50/30 via-white to-white">
+        <div className="flex flex-col lg:flex-row lg:items-end justify-between gap-5">
           <div className="max-w-3xl">
-            <div className="inline-flex items-center gap-2 text-xs sm:text-sm font-extrabold text-amber-900 bg-gradient-to-r from-amber-100 to-yellow-100 px-4 py-1.5 rounded-full border border-amber-300 shadow-2xs mb-4">
-              <Globe className="w-4 h-4 text-amber-600 shrink-0" />
+            <div className="inline-flex items-center gap-2 text-xs font-bold text-amber-900 bg-gradient-to-r from-amber-100 to-yellow-100 px-3.5 py-1 rounded-full border border-amber-300 shadow-2xs mb-3">
+              <Globe className="w-3.5 h-3.5 text-amber-600 shrink-0" />
               <span>International Supply Chain • 52 Verified Export Markets</span>
             </div>
-            <h2 className="text-3xl sm:text-4xl lg:text-5xl font-extrabold text-slate-900 font-heading tracking-tight leading-tight">
+            <h2 className="text-2xl sm:text-3xl lg:text-4xl font-extrabold text-slate-900 font-heading tracking-tight leading-tight">
               Our Global Export <span className="flame-gradient-text">Presence</span>
             </h2>
-            <p className="text-sm sm:text-base text-slate-600 mt-3 leading-relaxed">
+            <p className="text-xs sm:text-sm text-slate-600 mt-2.5 leading-relaxed">
               From our ISO 9001:2015 manufacturing plant in Sivakasi, Tamil Nadu, Glovel Matches LLP dispatches Full Container Loads (FCL) of wooden, wax, barbeque, and custom promotional matchboxes to importers across 52+ countries worldwide through Tuticorin Sea Port.
             </p>
           </div>
 
           {/* Quick Metrics Badge Strip */}
-          <div className="flex flex-wrap sm:flex-nowrap items-center gap-3 shrink-0">
-            <div className="bg-white p-3.5 sm:p-4 rounded-2xl border border-amber-200/80 shadow-xs text-center min-w-[110px]">
-              <div className="text-2xl sm:text-3xl font-extrabold text-amber-600 font-heading">52+</div>
-              <div className="text-[11px] sm:text-xs font-bold text-slate-600 mt-0.5">Destinations</div>
+          <div className="flex flex-wrap sm:flex-nowrap items-center gap-2.5 shrink-0">
+            <div className="bg-white p-3 rounded-xl border border-amber-200/80 shadow-2xs text-center min-w-[100px]">
+              <div className="text-xl sm:text-2xl font-extrabold text-amber-600 font-heading">52+</div>
+              <div className="text-[10px] sm:text-[11px] font-bold text-slate-600 mt-0.5">Destinations</div>
             </div>
-            <div className="bg-white p-3.5 sm:p-4 rounded-2xl border border-amber-200/80 shadow-xs text-center min-w-[110px]">
-              <div className="text-2xl sm:text-3xl font-extrabold text-slate-900 font-heading">5</div>
-              <div className="text-[11px] sm:text-xs font-bold text-slate-600 mt-0.5">Continents</div>
+            <div className="bg-white p-3 rounded-xl border border-amber-200/80 shadow-2xs text-center min-w-[100px]">
+              <div className="text-xl sm:text-2xl font-extrabold text-slate-900 font-heading">5</div>
+              <div className="text-[10px] sm:text-[11px] font-bold text-slate-600 mt-0.5">Continents</div>
             </div>
-            <div className="bg-amber-500/10 p-3.5 sm:p-4 rounded-2xl border border-amber-300 text-center min-w-[120px]">
-              <div className="text-sm sm:text-base font-extrabold text-amber-900 flex items-center justify-center gap-1.5">
-                <Anchor className="w-4 h-4 text-amber-700" />
+            <div className="bg-amber-500/10 p-3 rounded-xl border border-amber-300 text-center min-w-[110px]">
+              <div className="text-xs sm:text-sm font-extrabold text-amber-900 flex items-center justify-center gap-1">
+                <Anchor className="w-3.5 h-3.5 text-amber-700" />
                 <span>Tuticorin</span>
               </div>
-              <div className="text-[11px] font-bold text-amber-800 mt-0.5">Direct VOC Port</div>
+              <div className="text-[10px] sm:text-[11px] font-bold text-amber-800 mt-0.5">Direct VOC Port</div>
             </div>
           </div>
         </div>

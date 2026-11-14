@@ -52,27 +52,27 @@ export default function BlogPostPage({ onOpenRfq }) {
           </span>
         </div>
 
-        <h1 className="text-3xl sm:text-5xl font-extrabold text-slate-900 tracking-tight leading-tight">
+        <h1 className="text-2xl sm:text-3xl lg:text-4xl font-extrabold text-slate-900 tracking-tight leading-tight">
           {post.title}
         </h1>
-        <p className="text-lg text-slate-600 mt-5 leading-relaxed">{post.excerpt}</p>
+        <p className="text-sm sm:text-base text-slate-600 mt-3 sm:mt-4 leading-relaxed">{post.excerpt}</p>
 
-        <div className="mt-8 rounded-3xl overflow-hidden border border-slate-200 bg-white aspect-16/9">
+        <div className="mt-6 sm:mt-8 rounded-2xl overflow-hidden border border-slate-200 bg-white h-60 sm:h-80 md:h-[420px] w-full flex items-center justify-center">
           <SmartImage
             src={post.image}
             alt={post.title}
-            sizes="(max-width: 768px) 100vw, 768px"
-            className="w-full h-full object-cover"
+            sizes="(max-width: 768px) 100vw, 896px"
+            className="w-full h-full object-contain object-center"
           />
         </div>
 
-        <div className="mt-10 space-y-10">
+        <div className="mt-8 sm:mt-10 space-y-8 sm:space-y-10">
           {post.sections.map((section) => (
             <section key={section.heading}>
-              <h2 className="text-xl sm:text-2xl font-bold text-slate-900 mb-4">{section.heading}</h2>
-              <div className="space-y-4">
+              <h2 className="text-lg sm:text-xl font-bold text-slate-900 mb-3">{section.heading}</h2>
+              <div className="space-y-3.5">
                 {section.paragraphs.map((paragraph) => (
-                  <p key={paragraph.slice(0, 48)} className="text-slate-700 leading-relaxed text-[15px] sm:text-base">
+                  <p key={paragraph.slice(0, 48)} className="text-slate-600 leading-relaxed text-xs sm:text-sm">
                     {paragraph}
                   </p>
                 ))}
@@ -81,10 +81,10 @@ export default function BlogPostPage({ onOpenRfq }) {
           ))}
         </div>
 
-        <div className="mt-12 rounded-3xl bg-slate-900 text-white p-8 flex flex-col sm:flex-row sm:items-center sm:justify-between gap-6">
+        <div className="mt-10 sm:mt-12 rounded-2xl bg-slate-900 text-white p-6 sm:p-8 flex flex-col sm:flex-row sm:items-center sm:justify-between gap-6">
           <div>
-            <h2 className="text-xl font-extrabold">Talk to our export desk</h2>
-            <p className="text-slate-300 text-sm mt-2">
+            <h2 className="text-lg sm:text-xl font-extrabold">Talk to our export desk</h2>
+            <p className="text-slate-300 text-xs sm:text-sm mt-1.5 leading-relaxed">
               Request FOB/CIF pricing, free samples or private-label artwork guidelines.
             </p>
           </div>
@@ -92,7 +92,7 @@ export default function BlogPostPage({ onOpenRfq }) {
             {post.relatedProduct ? (
               <Link
                 to={post.relatedProduct}
-                className="inline-flex items-center gap-2 bg-white/10 hover:bg-white/15 text-white font-bold px-5 py-3 rounded-xl text-sm transition-colors"
+                className="inline-flex items-center gap-2 bg-white/10 hover:bg-white/15 text-white font-bold px-4 py-2.5 rounded-xl text-xs sm:text-sm transition-colors"
               >
                 View related products
               </Link>
@@ -100,7 +100,7 @@ export default function BlogPostPage({ onOpenRfq }) {
             <button
               type="button"
               onClick={() => onOpenRfq?.(`Blog: ${post.title}`)}
-              className="inline-flex items-center gap-2 bg-yellow-400 hover:bg-yellow-300 text-slate-950 font-bold px-5 py-3 rounded-xl text-sm transition-colors cursor-pointer"
+              className="inline-flex items-center gap-2 bg-yellow-400 hover:bg-yellow-300 text-slate-950 font-bold px-5 py-2.5 rounded-xl text-xs sm:text-sm transition-colors cursor-pointer"
             >
               Get Bulk Quote
               <ArrowRight className="w-4 h-4" />
@@ -110,8 +110,8 @@ export default function BlogPostPage({ onOpenRfq }) {
       </article>
 
       {related.length ? (
-        <div className="w-full px-4 sm:px-8 lg:px-12 xl:px-16 mt-16">
-          <h2 className="text-2xl font-extrabold text-slate-900 mb-6">More from the blog</h2>
+        <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 mt-12 sm:mt-16">
+          <h2 className="text-xl sm:text-2xl font-extrabold text-slate-900 mb-6">More from the blog</h2>
           <div className="grid grid-cols-1 md:grid-cols-3 gap-6">
             {related.map((item) => (
               <Link
@@ -120,7 +120,7 @@ export default function BlogPostPage({ onOpenRfq }) {
                 className="glass-card rounded-2xl p-5 bg-white border border-slate-200 hover:border-yellow-400 transition-colors"
               >
                 <p className="text-[11px] font-bold text-yellow-700 mb-2">{item.dateLabel}</p>
-                <h3 className="font-bold text-slate-900 leading-snug">{item.title}</h3>
+                <h3 className="text-sm sm:text-base font-bold text-slate-900 leading-snug">{item.title}</h3>
               </Link>
             ))}
           </div>

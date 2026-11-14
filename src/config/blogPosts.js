@@ -10,7 +10,7 @@ export const BLOG_POSTS = [
     date: '2026-08-06',
     dateLabel: 'August 6, 2026',
     category: 'Manufacturing',
-    image: '/assets/images/hero/banner 4.webp',
+    image: '/assets/images/products/household/household-match-12-featured.webp',
     keywords:
       'safety match manufacturing process, export quality matches india, sivakasi match factory, glovel matches production',
     relatedProduct: '/our-products',
@@ -52,7 +52,7 @@ export const BLOG_POSTS = [
     date: '2026-07-20',
     dateLabel: 'July 20, 2026',
     category: 'Product Insight',
-    image: '/assets/images/products/household/household-match-01.png',
+    image: '/assets/images/products/wax/wax-match-07-featured.webp',
     keywords:
       'wooden safety matches, household matchbox wholesale, why wooden matches, safety matches demand emerging markets',
     relatedProduct: '/household-matches',
@@ -87,7 +87,7 @@ export const BLOG_POSTS = [
     date: '2026-05-15',
     dateLabel: 'May 15, 2026',
     category: 'Buyer Guide',
-    image: '/assets/images/hero/banner 2.webp',
+    image: '/assets/images/products/wax/wax-match-08-featured.webp',
     keywords:
       'safety match specifications, matchbox sizes, matchstick length, import match specifications checklist',
     relatedProduct: '/our-products',
@@ -122,7 +122,7 @@ export const BLOG_POSTS = [
     date: '2026-06-10',
     dateLabel: 'June 10, 2026',
     category: 'Pricing & Logistics',
-    image: '/assets/images/hero/banner 3.webp',
+    image: '/assets/images/products/promotional/promotional-match-02-featured.webp',
     keywords:
       'safety matches wholesale price, fob vs cif matches, matchbox container cost 2026, tuticorin fob matches',
     relatedProduct: '/contact-us',
@@ -157,7 +157,7 @@ export const BLOG_POSTS = [
     date: '2026-06-15',
     dateLabel: 'June 15, 2026',
     category: 'Market Guide',
-    image: '/assets/images/products/wax/wax-match-02.png',
+    image: '/assets/images/buyers/Client-Oman-1.jpg',
     keywords:
       'safety matches supplier uae, dubai matchbox importer, import matches dubai, gcc safety matches wholesale',
     relatedProduct: '/wax-matches',
@@ -192,7 +192,7 @@ export const BLOG_POSTS = [
     date: '2026-05-21',
     dateLabel: 'May 21, 2026',
     category: 'Market Guide',
-    image: '/assets/images/products/household/household-match-02.png',
+    image: '/assets/images/products/household/household-match-17-featured.webp',
     keywords:
       'matchbox wholesale nigeria, safety matches importer nigeria, bulk matches lagos, distribute matchboxes nigeria',
     relatedProduct: '/household-matches',
@@ -227,7 +227,7 @@ export const BLOG_POSTS = [
     date: '2026-05-06',
     dateLabel: 'May 6, 2026',
     category: 'Market Guide',
-    image: '/assets/images/hero/banner 1.webp',
+    image: '/assets/images/buyers/Client-saudi.jpg',
     keywords:
       'safety matches supplier saudi arabia, wholesale matches ksa, import matchboxes saudi, indian match exporter gcc',
     relatedProduct: '/our-clients',
@@ -256,7 +256,7 @@ export const BLOG_POSTS = [
     date: '2026-07-09',
     dateLabel: 'July 9, 2026',
     category: 'Compliance',
-    image: '/assets/images/buyers/ISO-CERTIFICATE-SAFETY-MATCHES-LLP.png',
+    image: '/assets/images/products/household/household-match-15-featured.webp',
     keywords:
       'sabs safety matches, south africa match importer, safety matches south africa standards, import matches johannesburg',
     relatedProduct: '/about-us',
@@ -291,7 +291,7 @@ export const BLOG_POSTS = [
     date: '2026-04-20',
     dateLabel: 'April 20, 2026',
     category: 'Company',
-    image: '/assets/images/products/About-images.png',
+    image: '/assets/images/products/household/household-match-06-featured.webp',
     keywords:
       'glovel matches llp, best safety match manufacturer india, choose match exporter, private label matches supplier',
     relatedProduct: '/about-us',

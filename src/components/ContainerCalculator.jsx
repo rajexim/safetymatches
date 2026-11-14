@@ -13,18 +13,18 @@ export default function ContainerCalculator({ onOpenRfq }) {
   const estWeightTons = containerType === '20ft' ? '12 - 14 Metric Tons' : '24 - 26 Metric Tons';
 
   return (
-    <section id="calculator" className="py-20 bg-slate-100/60 relative border-t border-slate-200">
-      <div className="w-full px-4 sm:px-8 lg:px-12 xl:px-16">
+    <section id="calculator" className="py-12 sm:py-16 bg-slate-100/60 relative border-t border-slate-200">
+      <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
         
-        <div className="max-w-3xl mx-auto text-center mb-12">
-          <div className="inline-flex items-center gap-2 px-3 py-1 rounded-full bg-orange-100 text-orange-800 border border-orange-300 text-xs font-semibold mb-4">
+        <div className="max-w-3xl mx-auto text-center mb-10">
+          <div className="inline-flex items-center gap-2 px-3 py-1 rounded-full bg-orange-100 text-orange-800 border border-orange-300 text-xs font-semibold mb-3">
             <Calculator className="w-3.5 h-3.5 text-orange-600" />
             <span>Interactive Freight Tool</span>
           </div>
-          <h2 className="text-3xl sm:text-5xl font-extrabold text-slate-900">
+          <h2 className="text-2xl sm:text-3xl lg:text-4xl font-extrabold text-slate-900">
             Export Container Load <span className="flame-gradient-text">Estimator</span>
           </h2>
-          <p className="text-slate-600 text-base mt-3">
+          <p className="text-slate-600 text-xs sm:text-sm lg:text-base mt-2.5">
             Calculate your container loading capacity, outer carton requirements, and volume specs for sea freight shipping from Tuticorin Port (VOC Port).
           </p>
         </div>

@@ -64,15 +64,15 @@ export default function OurProductsPage({ onOpenRfq }) {
       <ProductCatalog onOpenRfq={onOpenRfq} />
 
       {/* Select Specific Product Category Cards Section (Placed Below Glovel Matches LLP Factory Line) */}
-      <div className="w-full px-4 sm:px-8 lg:px-12 xl:px-16 my-16">
-        <div className="mb-8">
-          <span className="text-sm font-bold text-amber-700 bg-amber-100 px-3.5 py-1.5 rounded-full border border-amber-300 inline-block mb-3">
+      <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 my-12 sm:my-16">
+        <div className="mb-6 sm:mb-8">
+          <span className="text-xs font-bold text-amber-700 bg-amber-100 px-3 py-1 rounded-full border border-amber-300 inline-block mb-2.5">
             Detailed Product Specifications
           </span>
           <h2 className="text-2xl sm:text-3xl font-extrabold text-slate-900">
             Select Specific Product Category for Technical Specs & Container Loads
           </h2>
-          <p className="text-sm sm:text-base text-slate-600 mt-2">Jump to dedicated technical pages with full stick counts, box sizes, splint dimensions, and 20FT/40FT HC container estimators.</p>
+          <p className="text-xs sm:text-sm text-slate-600 mt-1.5">Jump to dedicated technical pages with full stick counts, box sizes, splint dimensions, and 20FT/40FT HC container estimators.</p>
         </div>
 
         <div className="grid grid-cols-1 md:grid-cols-3 lg:grid-cols-5 gap-4">
@@ -80,10 +80,10 @@ export default function OurProductsPage({ onOpenRfq }) {
             <Link
               key={cat.link}
               to={cat.link}
-              className="glass-card p-5 rounded-2xl bg-white border border-slate-200 hover:border-amber-500 transition-all flex flex-col justify-between group shadow-xs hover:shadow-md"
+              className="glass-card p-4 sm:p-5 rounded-2xl bg-white border border-slate-200 hover:border-amber-500 transition-all flex flex-col justify-between group shadow-xs hover:shadow-md"
             >
               <div>
-                <div className="relative aspect-square w-full rounded-xl overflow-hidden mb-4 bg-white border border-slate-200 p-3 flex items-center justify-center">
+                <div className="relative aspect-square w-full rounded-xl overflow-hidden mb-3 bg-white border border-slate-200 p-2.5 flex items-center justify-center">
                   <SmartImage
                     src={cat.image}
                     alt={`${cat.title} manufactured by Glovel Matches LLP`}
@@ -93,19 +93,19 @@ export default function OurProductsPage({ onOpenRfq }) {
                     className="w-full h-full object-contain group-hover:scale-105 transition-transform duration-300"
                   />
                 </div>
-                <span className="text-xs font-bold px-2.5 py-1 rounded bg-amber-100 text-amber-800 border border-amber-300 block w-fit mb-2.5">
+                <span className="text-[11px] font-bold px-2 py-0.5 rounded bg-amber-100 text-amber-800 border border-amber-300 block w-fit mb-2">
                   {cat.badge}
                 </span>
-                <h3 className="text-lg sm:text-xl font-extrabold text-slate-900 group-hover:text-amber-600 transition-colors mb-2.5">
+                <h3 className="text-base sm:text-lg font-bold text-slate-900 group-hover:text-amber-600 transition-colors mb-2">
                   {cat.title}
                 </h3>
-                <p className="text-slate-600 text-sm leading-relaxed mb-4">
+                <p className="text-slate-600 text-xs leading-relaxed mb-3">
                   {cat.description}
                 </p>
               </div>
-              <div className="flex items-center gap-1.5 text-sm font-extrabold text-amber-600 group-hover:translate-x-1 transition-transform">
+              <div className="flex items-center gap-1.5 text-xs font-bold text-amber-600 group-hover:translate-x-1 transition-transform">
                 <span>View Full Specs</span>
-                <ChevronRight className="w-4 h-4" />
+                <ChevronRight className="w-3.5 h-3.5" />
               </div>
             </Link>
           ))}

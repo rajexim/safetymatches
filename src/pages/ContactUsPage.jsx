@@ -55,8 +55,8 @@ export default function ContactUsPage({ onOpenRfq }) {
         subtitle={t('contact.subtitle')}
       />
 
-      <div className="w-full px-4 sm:px-8 lg:px-12 xl:px-16">
-        <div className="grid grid-cols-1 lg:grid-cols-12 gap-12">
+      <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+        <div className="grid grid-cols-1 lg:grid-cols-12 gap-8 lg:gap-12">
           
           {/* Contact Details Column */}
           <div className="lg:col-span-5 space-y-8">

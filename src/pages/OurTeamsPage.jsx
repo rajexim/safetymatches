@@ -14,7 +14,7 @@ export default function OurTeamsPage({ onOpenRfq }) {
 
   return (
     <div className="py-12 lg:py-20 bg-slate-50">
-      
+
       {/* Centered Page Title Box */}
       <PageTitleBox
         badgeIcon={Users}
@@ -27,31 +27,31 @@ export default function OurTeamsPage({ onOpenRfq }) {
         subtitle="Technical know-how coupled with vast industry experience. Our dedicated team of engineers, quality analysts, and export managers ensure every matchbox meets international standards."
       />
 
-      <div className="w-full px-4 sm:px-8 lg:px-12 xl:px-16 space-y-16">
-        
+      <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 space-y-12 sm:space-y-16">
+
         {/* Managing Director Profile Section */}
-        <div className="bg-white rounded-3xl p-8 sm:p-10 border border-slate-200 shadow-xs grid grid-cols-1 lg:grid-cols-12 gap-8 items-center">
+        <div className="bg-white rounded-2xl p-6 sm:p-8 border border-slate-200 shadow-xs grid grid-cols-1 lg:grid-cols-12 gap-8 items-center">
           <div className="lg:col-span-4 flex flex-col items-center text-center">
-            <div className="relative w-48 h-48 rounded-2xl overflow-hidden bg-slate-100 border-2 border-yellow-500 shadow-md mb-4">
+            <div className="relative w-36 h-36 sm:w-40 sm:h-40 rounded-xl overflow-hidden bg-slate-100 border-2 border-yellow-500 shadow-md mb-3">
               <SmartImage
                 src={MD_IMAGE_URL}
                 alt={`${md.name}, ${md.role} of ${md.company}`}
-                sizes="192px"
+                sizes="160px"
                 decoding="async"
                 className="w-full h-full object-cover object-top"
               />
             </div>
-            <h3 className="text-xl font-bold text-slate-900">{md.name}</h3>
+            <h3 className="text-lg sm:text-xl font-bold text-slate-900">{md.name}</h3>
             <div className="text-xs font-bold text-yellow-700 uppercase tracking-wider mt-0.5">{md.role}</div>
-            <div className="text-[11px] text-slate-500 font-mono mt-1">{md.company}</div>
+            <div className="text-[11px] text-slate-500 font-mono mt-0.5">{md.company}</div>
           </div>
 
-          <div className="lg:col-span-8 space-y-4">
+          <div className="lg:col-span-8 space-y-3 sm:space-y-4">
             <div className="inline-flex items-center gap-2 text-amber-600 font-semibold text-xs uppercase tracking-wider">
               <Quote className="w-4 h-4 fill-amber-500 text-amber-500" />
               <span>Message From Managing Director</span>
             </div>
-            <blockquote className="text-slate-700 text-sm sm:text-base leading-relaxed italic bg-slate-50 p-6 rounded-2xl border border-slate-200">
+            <blockquote className="text-slate-700 text-xs sm:text-sm leading-relaxed italic bg-slate-50 p-5 sm:p-6 rounded-xl border border-slate-200">
               "We regard quality as our most successful attribute and it’s the key to our success, today and tomorrow. Our well-established business relations with quality-conscious buyers deliver desired outputs as demanded by our customers. Further, our well-defined business operations ensure our customers get nothing but the best deals from us."
             </blockquote>
           </div>
@@ -59,7 +59,7 @@ export default function OurTeamsPage({ onOpenRfq }) {
 
         {/* Facilities & Expertise Highlights */}
         <div className="grid grid-cols-1 md:grid-cols-3 gap-6">
-          <div className="glass-card p-6 rounded-2xl bg-white border border-slate-200">
+          <div className="glass-card p-5 sm:p-6 rounded-2xl bg-white border border-slate-200">
             <div className="w-10 h-10 rounded-xl bg-amber-100 border border-amber-300 flex items-center justify-center mb-4 text-amber-700 font-bold">
               <Shield className="w-5 h-5" />
             </div>
@@ -69,7 +69,7 @@ export default function OurTeamsPage({ onOpenRfq }) {
             </p>
           </div>
 
-          <div className="glass-card p-6 rounded-2xl bg-white border border-slate-200">
+          <div className="glass-card p-5 sm:p-6 rounded-2xl bg-white border border-slate-200">
             <div className="w-10 h-10 rounded-xl bg-emerald-100 border border-emerald-300 flex items-center justify-center mb-4 text-emerald-700 font-bold">
               <Factory className="w-5 h-5" />
             </div>
@@ -79,7 +79,7 @@ export default function OurTeamsPage({ onOpenRfq }) {
             </p>
           </div>
 
-          <div className="glass-card p-6 rounded-2xl bg-white border border-slate-200">
+          <div className="glass-card p-5 sm:p-6 rounded-2xl bg-white border border-slate-200">
             <div className="w-10 h-10 rounded-xl bg-blue-100 border border-blue-300 flex items-center justify-center mb-4 text-blue-700 font-bold">
               <CheckCircle2 className="w-5 h-5" />
             </div>
@@ -91,15 +91,15 @@ export default function OurTeamsPage({ onOpenRfq }) {
         </div>
 
         {/* Management Team Grid with Photos */}
-        <div className="bg-white p-6 sm:p-10 rounded-3xl border border-slate-200 shadow-xs">
-          <h3 className="text-2xl font-extrabold text-slate-900 mb-2">Guiding Geniuses & Management Team</h3>
-          <p className="text-xs text-slate-500 mb-8">Dedicated department leads handling B2B inquiries, production quality, purchasing, and port logistics.</p>
+        <div className="bg-white p-6 sm:p-8 rounded-2xl border border-slate-200 shadow-xs">
+          <h3 className="text-xl sm:text-2xl font-extrabold text-slate-900 mb-1.5">Guiding Geniuses & Management Team</h3>
+          <p className="text-xs text-slate-500 mb-6 sm:mb-8">Dedicated department leads handling B2B inquiries, production quality, purchasing, and port logistics.</p>
 
           <div className="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-3 xl:grid-cols-4 gap-6">
             {team.map((member) => (
-              <div key={member.name} className="p-5 rounded-2xl bg-slate-50 border border-slate-200 hover:border-amber-400 transition-all flex flex-col group shadow-xs">
+              <div key={member.name} className="p-4 sm:p-5 rounded-xl bg-slate-50 border border-slate-200 hover:border-amber-400 transition-all flex flex-col group shadow-xs">
                 <div>
-                  <div className="relative w-full aspect-square rounded-xl overflow-hidden bg-slate-200 border border-slate-300 mb-4">
+                  <div className="relative w-full aspect-square rounded-xl overflow-hidden bg-slate-200 border border-slate-300 mb-3 sm:mb-4">
                     <SmartImage
                       src={member.image}
                       alt={`${member.name}, ${member.role} at Glovel Matches LLP`}
@@ -113,7 +113,7 @@ export default function OurTeamsPage({ onOpenRfq }) {
                       }}
                     />
                   </div>
-                  <h4 className="text-base font-bold text-slate-900 group-hover:text-amber-700 transition-colors">{member.name}</h4>
+                  <h4 className="text-sm sm:text-base font-bold text-slate-900 group-hover:text-amber-700 transition-colors">{member.name}</h4>
                   <div className="text-xs font-semibold text-amber-700 mt-0.5">{member.role}</div>
                 </div>
               </div>
@@ -122,16 +122,16 @@ export default function OurTeamsPage({ onOpenRfq }) {
         </div>
 
         {/* CTA Box */}
-        <div className="rounded-3xl bg-slate-900 text-white p-8 sm:p-12 flex flex-col md:flex-row items-center justify-between gap-8 shadow-xl">
+        <div className="rounded-2xl bg-slate-900 text-white p-6 sm:p-10 flex flex-col md:flex-row items-center justify-between gap-6 shadow-xl">
           <div>
-            <h2 className="text-2xl sm:text-3xl font-extrabold mb-2">Connect Directly with Glovel Export Desk</h2>
-            <p className="text-slate-300 text-sm max-w-xl">
+            <h2 className="text-xl sm:text-2xl font-extrabold mb-1.5">Connect Directly with Glovel Export Desk</h2>
+            <p className="text-slate-300 text-xs sm:text-sm max-w-xl">
               Our business development and logistics managers are available to assist you with container quotes, custom packaging specs, or sample kits.
             </p>
           </div>
           <button
             onClick={() => onOpenRfq('Team Consultation Inquiry')}
-            className="bg-amber-500 hover:bg-amber-600 text-slate-950 font-bold px-8 py-4 rounded-xl shadow-lg transition-all text-sm shrink-0 cursor-pointer"
+            className="bg-amber-500 hover:bg-amber-600 text-slate-950 font-bold px-6 py-3.5 rounded-xl shadow-lg transition-all text-xs sm:text-sm shrink-0 cursor-pointer"
           >
             Contact Management Desk
           </button>

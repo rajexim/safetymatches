@@ -40,7 +40,7 @@ export default function HeroSection({ onOpenRfq }) {
   return (
     <section className="relative bg-slate-900 overflow-hidden border-b border-slate-200">
       {/* Full-width Edge-to-Edge Hero Banner Slider */}
-      <div className="relative w-full overflow-hidden bg-slate-950 group aspect-[1920/737] min-h-[460px] sm:min-h-[580px] lg:min-h-[660px] xl:min-h-[720px] flex items-center justify-start">
+      <div className="relative w-full overflow-hidden bg-slate-950 group aspect-[1920/737] min-h-[300px] sm:min-h-[380px] lg:min-h-[440px] xl:min-h-[480px] flex items-center justify-start">
         {banners.map((b, idx) => (
           <SmartImage
             key={`${b.id || b.image}-${idx}`}
@@ -58,55 +58,57 @@ export default function HeroSection({ onOpenRfq }) {
 
         <div className="absolute inset-0 z-20 bg-gradient-to-t from-slate-950/95 via-slate-950/50 to-slate-900/20 md:bg-gradient-to-r md:from-slate-950/95 md:via-slate-950/65 md:to-transparent" />
 
-        <div className="relative z-30 w-full h-full flex items-center justify-start px-6 sm:px-12 lg:px-16 xl:px-24 py-12 sm:py-16">
-          <div className="text-left max-w-2xl lg:max-w-4xl">
-            <div className="inline-block px-4 py-1.5 rounded-full bg-yellow-400 text-slate-950 text-xs sm:text-sm font-extrabold uppercase tracking-wider mb-4 shadow-sm">
-              {site.factoryBadge || 'Factory Direct Export'}
-            </div>
+        <div className="relative z-30 w-full h-full flex items-center justify-start">
+          <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 w-full py-10 sm:py-14">
+            <div className="text-left max-w-xl lg:max-w-2xl">
+              <div className="inline-block px-3.5 py-1 rounded-full bg-yellow-400 text-slate-950 text-xs sm:text-sm font-extrabold uppercase tracking-wider mb-3.5 shadow-sm">
+                {site.factoryBadge || 'Factory Direct Export'}
+              </div>
 
-            <h1 className="text-4xl sm:text-6xl lg:text-7xl font-extrabold text-white tracking-tight leading-[1.1] mb-5 drop-shadow-md font-heading">
-              {slide.title}
-            </h1>
+              <h1 className="text-2xl sm:text-4xl lg:text-5xl font-extrabold text-white tracking-tight leading-tight mb-3.5 drop-shadow-md font-heading">
+                {slide.title}
+              </h1>
 
-            <p className="text-slate-100 text-base sm:text-xl lg:text-2xl leading-relaxed mb-8 drop-shadow-sm max-w-3xl">
-              {slide.subtitle}
-            </p>
+              <p className="text-slate-100 text-xs sm:text-sm lg:text-base leading-relaxed mb-6 drop-shadow-xs max-w-xl">
+                {slide.subtitle}
+              </p>
 
-            <div className="flex flex-wrap items-center gap-4">
-              <button
-                onClick={onOpenRfq}
-                className="flex items-center gap-3 bg-gradient-to-r from-yellow-400 via-amber-500 to-yellow-500 hover:from-yellow-500 hover:to-amber-600 text-slate-950 font-extrabold px-8 py-4 rounded-2xl shadow-xl text-base sm:text-lg cursor-pointer transition-all hover:scale-[1.02]"
-              >
-                <span>{site.heroCta || 'Request Factory Quotation'}</span>
-                <ChevronRight className="w-5 h-5" />
-              </button>
+              <div className="flex flex-wrap items-center gap-3">
+                <button
+                  onClick={onOpenRfq}
+                  className="flex items-center gap-2.5 bg-gradient-to-r from-yellow-400 via-amber-500 to-yellow-500 hover:from-yellow-500 hover:to-amber-600 text-slate-950 font-extrabold px-6 py-3 rounded-xl shadow-lg text-xs sm:text-sm cursor-pointer transition-all hover:scale-[1.02]"
+                >
+                  <span>{site.heroCta || 'Request Factory Quotation'}</span>
+                  <ChevronRight className="w-4 h-4" />
+                </button>
+              </div>
             </div>
           </div>
         </div>
 
         <button
           onClick={() => setCurrentSlide((prev) => (prev - 1 + banners.length) % banners.length)}
-          className="absolute left-4 sm:left-8 top-1/2 -translate-y-1/2 z-40 p-3 sm:p-4 rounded-full bg-slate-900/75 hover:bg-yellow-400 hover:text-slate-950 text-white shadow-2xl backdrop-blur-md transition-all cursor-pointer border border-white/20"
+          className="absolute left-3 sm:left-6 top-1/2 -translate-y-1/2 z-40 p-2.5 sm:p-3 rounded-full bg-slate-900/75 hover:bg-yellow-400 hover:text-slate-950 text-white shadow-xl backdrop-blur-md transition-all cursor-pointer border border-white/20"
           aria-label="Previous Slide"
         >
-          <ChevronLeft className="w-6 h-6 sm:w-7 sm:h-7" />
+          <ChevronLeft className="w-5 h-5 sm:w-6 sm:h-6" />
         </button>
 
         <button
           onClick={() => setCurrentSlide((prev) => (prev + 1) % banners.length)}
-          className="absolute right-4 sm:right-8 top-1/2 -translate-y-1/2 z-40 p-3 sm:p-4 rounded-full bg-slate-900/75 hover:bg-yellow-400 hover:text-slate-950 text-white shadow-2xl backdrop-blur-md transition-all cursor-pointer border border-white/20"
+          className="absolute right-3 sm:right-6 top-1/2 -translate-y-1/2 z-40 p-2.5 sm:p-3 rounded-full bg-slate-900/75 hover:bg-yellow-400 hover:text-slate-950 text-white shadow-xl backdrop-blur-md transition-all cursor-pointer border border-white/20"
           aria-label="Next Slide"
         >
-          <ChevronRight className="w-6 h-6 sm:w-7 sm:h-7" />
+          <ChevronRight className="w-5 h-5 sm:w-6 sm:h-6" />
         </button>
 
-        <div className="absolute bottom-5 sm:bottom-8 right-6 sm:right-12 z-40 flex items-center gap-2 bg-slate-950/80 backdrop-blur-md px-4 py-2.5 rounded-full border border-slate-700/60 shadow-xl">
+        <div className="absolute bottom-4 sm:bottom-6 right-4 sm:right-8 z-40 flex items-center gap-2 bg-slate-950/80 backdrop-blur-md px-3.5 py-2 rounded-full border border-slate-700/60 shadow-lg">
           {banners.map((_, idx) => (
             <button
               key={idx}
               onClick={() => setCurrentSlide(idx)}
-              className={`h-3 rounded-full transition-all cursor-pointer ${
-                currentSlide === idx ? 'w-10 bg-yellow-400' : 'w-3 bg-white/70 hover:bg-white'
+              className={`h-2.5 rounded-full transition-all cursor-pointer ${
+                currentSlide === idx ? 'w-8 bg-yellow-400' : 'w-2.5 bg-white/70 hover:bg-white'
               }`}
               aria-label={`Slide ${idx + 1}`}
             />
@@ -114,36 +116,38 @@ export default function HeroSection({ onOpenRfq }) {
         </div>
       </div>
 
-      {/* Trust Badges & Stats Bar - Full Width Container */}
-      <div className="w-full bg-slate-100/90 py-5 sm:py-6 border-t border-slate-200 px-4 sm:px-8 lg:px-12 xl:px-16 space-y-5 sm:space-y-6">
-        <div className="flex justify-center">
-          <div className="inline-flex flex-wrap items-center justify-center gap-3 bg-white border border-slate-200 px-6 py-2.5 rounded-full text-xs sm:text-sm font-bold text-slate-800 shadow-sm">
-            <span className="flex items-center gap-2">
-              <img src="/assets/images/galleries/indiaflag.svg" alt="Flag of India" width="24" height="17" className="h-4 w-auto rounded-xs shrink-0" />
-              {site.trustBadge || 'Sivakasi Factory Direct Export'}
-            </span>
-            <span className="text-slate-300">•</span>
-            <span className="text-yellow-600 font-extrabold">Glovel Matches LLP</span>
-            <span className="text-slate-300">•</span>
-            <span className="flex items-center gap-1.5 text-emerald-700 font-extrabold">
-              <ShieldCheck className="w-4 h-4 text-emerald-600" />
-              ISO 9001:2015
-            </span>
+      {/* Trust Badges & Stats Bar */}
+      <div className="w-full bg-slate-100/90 py-5 sm:py-6 border-t border-slate-200">
+        <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 space-y-4 sm:space-y-5">
+          <div className="flex justify-center">
+            <div className="inline-flex flex-wrap items-center justify-center gap-2.5 bg-white border border-slate-200 px-5 py-2 rounded-full text-xs sm:text-sm font-bold text-slate-800 shadow-2xs">
+              <span className="flex items-center gap-1.5">
+                <img src="/assets/images/galleries/indiaflag.svg" alt="Flag of India" width="20" height="14" className="h-3.5 w-auto rounded-xs shrink-0" />
+                {site.trustBadge || 'Sivakasi Factory Direct Export'}
+              </span>
+              <span className="text-slate-300">•</span>
+              <span className="text-yellow-600 font-extrabold">Glovel Matches LLP</span>
+              <span className="text-slate-300">•</span>
+              <span className="flex items-center gap-1.5 text-emerald-700 font-extrabold">
+                <ShieldCheck className="w-4 h-4 text-emerald-600" />
+                ISO 9001:2015
+              </span>
+            </div>
           </div>
-        </div>
 
-        <div className="grid grid-cols-3 gap-4 sm:gap-6 max-w-6xl mx-auto bg-white p-4 sm:p-6 rounded-2xl border border-slate-200 shadow-sm text-center">
-          <div>
-            <div className="text-3xl sm:text-5xl lg:text-6xl font-extrabold text-slate-900 font-heading">1.2B+</div>
-            <div className="text-sm sm:text-base text-slate-600 font-semibold mt-1">Matches Produced / Year</div>
-          </div>
-          <div>
-            <div className="text-3xl sm:text-5xl lg:text-6xl font-extrabold text-yellow-600 font-heading">52+</div>
-            <div className="text-sm sm:text-base text-slate-600 font-semibold mt-1">Export Nations</div>
-          </div>
-          <div>
-            <div className="text-3xl sm:text-5xl lg:text-6xl font-extrabold text-emerald-600 font-heading">0%</div>
-            <div className="text-sm sm:text-base text-slate-600 font-semibold mt-1">Damp Failure Rate</div>
+          <div className="grid grid-cols-3 gap-3 sm:gap-6 max-w-4xl mx-auto bg-white p-3.5 sm:p-5 rounded-2xl border border-slate-200 shadow-2xs text-center">
+            <div>
+              <div className="text-2xl sm:text-3xl lg:text-4xl font-extrabold text-slate-900 font-heading">1.2B+</div>
+              <div className="text-xs sm:text-sm text-slate-600 font-medium mt-0.5">Matches / Year</div>
+            </div>
+            <div>
+              <div className="text-2xl sm:text-3xl lg:text-4xl font-extrabold text-yellow-600 font-heading">52+</div>
+              <div className="text-xs sm:text-sm text-slate-600 font-medium mt-0.5">Export Nations</div>
+            </div>
+            <div>
+              <div className="text-2xl sm:text-3xl lg:text-4xl font-extrabold text-emerald-600 font-heading">0%</div>
+              <div className="text-xs sm:text-sm text-slate-600 font-medium mt-0.5">Damp Failure Rate</div>
+            </div>
           </div>
         </div>
       </div>
