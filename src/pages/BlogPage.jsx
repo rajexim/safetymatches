@@ -3,30 +3,27 @@ import { Link } from '../router/Router';
 import { BookOpen, ArrowRight, Calendar, Tag } from 'lucide-react';
 import { BLOG_POSTS, blogPostPath } from '../config/blogPosts';
 import SmartImage from '../components/SmartImage';
+import PageTitleBox from '../components/PageTitleBox';
 
 export default function BlogPage({ onOpenRfq }) {
   const posts = [...BLOG_POSTS].sort((a, b) => (a.date < b.date ? 1 : -1));
 
   return (
     <div className="py-12 lg:py-20 bg-slate-50">
-      <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 mb-14">
-        <div className="max-w-3xl">
-          <div className="inline-flex items-center gap-2 px-3 py-1 rounded-full bg-yellow-100 text-yellow-900 border border-yellow-300 text-xs font-bold mb-4">
-            <BookOpen className="w-3.5 h-3.5 text-yellow-600" />
-            <span>Glovel Matches LLP Insights</span>
-          </div>
-          <h1 className="text-4xl sm:text-6xl font-extrabold text-slate-900 tracking-tight">
+      {/* Centered Page Title Box */}
+      <PageTitleBox
+        badgeIcon={BookOpen}
+        badgeText="Glovel Matches LLP Insights"
+        title={
+          <>
             Safety Matches <span className="flame-gradient-text">Export Blog</span>
-          </h1>
-          <p className="text-lg text-slate-600 mt-4 leading-relaxed">
-            Buyer guides, manufacturing notes and market tips for importers, distributors and FMCG
-            procurement teams sourcing safety matches from Sivakasi, India.
-          </p>
-        </div>
-      </div>
+          </>
+        }
+        subtitle="Buyer guides, manufacturing notes and market tips for importers, distributors and FMCG procurement teams sourcing safety matches from Sivakasi, India."
+      />
 
-      <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
-        <div className="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-8">
+      <div className="w-full px-4 sm:px-8 lg:px-12 xl:px-16">
+        <div className="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 xl:grid-cols-4 gap-6 lg:gap-8">
           {posts.map((post) => (
             <article
               key={post.slug}

@@ -2,6 +2,7 @@ import React from 'react';
 import { Users, Mail, Phone, Globe, Shield, Award, Briefcase, CheckCircle2, Quote, Building2, Factory } from 'lucide-react';
 import ABOUT_DATA from '../config/about.json';
 import SmartImage from '../components/SmartImage';
+import PageTitleBox from '../components/PageTitleBox';
 import { MD_IMAGE_URL, useTeam } from '../hooks/useTeam';
 
 export default function OurTeamsPage({ onOpenRfq }) {
@@ -14,23 +15,19 @@ export default function OurTeamsPage({ onOpenRfq }) {
   return (
     <div className="py-12 lg:py-20 bg-slate-50">
       
-      {/* Header */}
-      <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 mb-16">
-        <div className="max-w-3xl">
-          <div className="inline-flex items-center gap-2 px-3 py-1 rounded-full bg-yellow-100 text-yellow-900 border border-yellow-300 text-xs font-semibold mb-4">
-            <Users className="w-3.5 h-3.5 text-yellow-600" />
-            <span>Glovel Matches LLP Leadership</span>
-          </div>
-          <h1 className="text-4xl sm:text-6xl font-extrabold text-slate-900 tracking-tight">
+      {/* Centered Page Title Box */}
+      <PageTitleBox
+        badgeIcon={Users}
+        badgeText="Glovel Matches LLP Leadership"
+        title={
+          <>
             Meet Our <span className="flame-gradient-text">Leadership & Team</span>
-          </h1>
-          <p className="text-lg text-slate-600 mt-4 leading-relaxed">
-            Technical know-how coupled with vast industry experience. Our dedicated team of engineers, quality analysts, and export managers ensure every matchbox meets international standards.
-          </p>
-        </div>
-      </div>
+          </>
+        }
+        subtitle="Technical know-how coupled with vast industry experience. Our dedicated team of engineers, quality analysts, and export managers ensure every matchbox meets international standards."
+      />
 
-      <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 space-y-16">
+      <div className="w-full px-4 sm:px-8 lg:px-12 xl:px-16 space-y-16">
         
         {/* Managing Director Profile Section */}
         <div className="bg-white rounded-3xl p-8 sm:p-10 border border-slate-200 shadow-xs grid grid-cols-1 lg:grid-cols-12 gap-8 items-center">

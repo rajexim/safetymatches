@@ -57,8 +57,10 @@ export const SITE = {
   logo: `${SITE_URL}/assets/images/galleries/safety-Matches-logo.jpg`,
   defaultImage: `${SITE_URL}/assets/images/hero/banner%201.webp`,
   email: 'sales@glovel.in',
-  phoneTel: '+919952538046',
-  phoneDisplay: '+91 99525 38046',
+  phoneTel: '+919994947056',
+  phoneDisplay: '+91 99949 47056',
+  whatsappTel: '+919952538046',
+  whatsappDisplay: '+91 99525 38046',
   foundingLocation: 'Sivakasi, Tamil Nadu, India',
   headOffice: {
     streetAddress: 'No. 3, Balaji Street, M. G. M. Nagar, Avaniyapuram Bye Pass',
@@ -104,7 +106,6 @@ export const ROUTES = [
   '/promotional-matches',
   '/our-teams',
   '/our-clients',
-  '/videos',
   '/blog',
   ...BLOG_ROUTES.filter((route) => route !== '/blog'),
   '/contact-us'

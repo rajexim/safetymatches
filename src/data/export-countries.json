@@ -1,0 +1,418 @@
+[
+  {
+    "name": "Albania",
+    "code": "al",
+    "region": "Europe",
+    "flag": "https://flagcdn.com/w80/al.png",
+    "x": 555.0,
+    "y": 135.3
+  },
+  {
+    "name": "Argentina",
+    "code": "ar",
+    "region": "Americas",
+    "flag": "https://flagcdn.com/w80/ar.png",
+    "x": 337.8,
+    "y": 346.1
+  },
+  {
+    "name": "Armenia",
+    "code": "am",
+    "region": "Asia & Europe",
+    "flag": "https://flagcdn.com/w80/am.png",
+    "x": 623.6,
+    "y": 138.6
+  },
+  {
+    "name": "Australia",
+    "code": "au",
+    "region": "Asia Pacific",
+    "flag": "https://flagcdn.com/w80/au.png",
+    "x": 871.7,
+    "y": 320.3
+  },
+  {
+    "name": "Bahrain",
+    "code": "bh",
+    "region": "Middle East",
+    "flag": "https://flagcdn.com/w80/bh.png",
+    "x": 640.3,
+    "y": 177.8
+  },
+  {
+    "name": "Benin",
+    "code": "bj",
+    "region": "Africa",
+    "flag": "https://flagcdn.com/w80/bj.png",
+    "x": 506.4,
+    "y": 224.2
+  },
+  {
+    "name": "Canada",
+    "code": "ca",
+    "region": "Americas",
+    "flag": "https://flagcdn.com/w80/ca.png",
+    "x": 204.7,
+    "y": 94.2
+  },
+  {
+    "name": "Chile",
+    "code": "cl",
+    "region": "Americas",
+    "flag": "https://flagcdn.com/w80/cl.png",
+    "x": 301.4,
+    "y": 348.9
+  },
+  {
+    "name": "Colombia",
+    "code": "co",
+    "region": "Americas",
+    "flag": "https://flagcdn.com/w80/co.png",
+    "x": 293.9,
+    "y": 237.5
+  },
+  {
+    "name": "Congo",
+    "code": "cg",
+    "region": "Africa",
+    "flag": "https://flagcdn.com/w80/cg.png",
+    "x": 543.9,
+    "y": 250.6
+  },
+  {
+    "name": "Conakry (Guinea)",
+    "code": "gn",
+    "region": "Africa",
+    "flag": "https://flagcdn.com/w80/gn.png",
+    "x": 473.3,
+    "y": 222.5
+  },
+  {
+    "name": "Costa Rica",
+    "code": "cr",
+    "region": "Americas",
+    "flag": "https://flagcdn.com/w80/cr.png",
+    "x": 267.5,
+    "y": 223.1
+  },
+  {
+    "name": "C\u00f4te d'Ivoire",
+    "code": "ci",
+    "region": "Africa",
+    "flag": "https://flagcdn.com/w80/ci.png",
+    "x": 484.7,
+    "y": 229.2
+  },
+  {
+    "name": "Dominican Republic",
+    "code": "do",
+    "region": "Americas",
+    "flag": "https://flagcdn.com/w80/do.png",
+    "x": 305.3,
+    "y": 198.1
+  },
+  {
+    "name": "Egypt",
+    "code": "eg",
+    "region": "Africa & Middle East",
+    "flag": "https://flagcdn.com/w80/eg.png",
+    "x": 585.6,
+    "y": 175.6
+  },
+  {
+    "name": "El Salvador",
+    "code": "sv",
+    "region": "Americas",
+    "flag": "https://flagcdn.com/w80/sv.png",
+    "x": 253.3,
+    "y": 211.9
+  },
+  {
+    "name": "Estonia",
+    "code": "ee",
+    "region": "Europe",
+    "flag": "https://flagcdn.com/w80/ee.png",
+    "x": 569.4,
+    "y": 87.5
+  },
+  {
+    "name": "Georgia",
+    "code": "ge",
+    "region": "Europe",
+    "flag": "https://flagcdn.com/w80/ge.png",
+    "x": 620.3,
+    "y": 132.5
+  },
+  {
+    "name": "Ghana",
+    "code": "gh",
+    "region": "Africa",
+    "flag": "https://flagcdn.com/w80/gh.png",
+    "x": 497.2,
+    "y": 228.1
+  },
+  {
+    "name": "Guatemala",
+    "code": "gt",
+    "region": "Americas",
+    "flag": "https://flagcdn.com/w80/gt.png",
+    "x": 249.4,
+    "y": 206.4
+  },
+  {
+    "name": "Honduras",
+    "code": "hn",
+    "region": "Americas",
+    "flag": "https://flagcdn.com/w80/hn.png",
+    "x": 260.6,
+    "y": 208.1
+  },
+  {
+    "name": "Hong Kong",
+    "code": "hk",
+    "region": "Asia Pacific",
+    "flag": "https://flagcdn.com/w80/hk.png",
+    "x": 816.9,
+    "y": 188.1
+  },
+  {
+    "name": "Israel",
+    "code": "il",
+    "region": "Middle East",
+    "flag": "https://flagcdn.com/w80/il.png",
+    "x": 596.7,
+    "y": 163.9
+  },
+  {
+    "name": "Kenya",
+    "code": "ke",
+    "region": "Africa",
+    "flag": "https://flagcdn.com/w80/ke.png",
+    "x": 605.3,
+    "y": 250.0
+  },
+  {
+    "name": "Latvia",
+    "code": "lv",
+    "region": "Europe",
+    "flag": "https://flagcdn.com/w80/lv.png",
+    "x": 568.3,
+    "y": 92.2
+  },
+  {
+    "name": "Lebanon",
+    "code": "lb",
+    "region": "Middle East",
+    "flag": "https://flagcdn.com/w80/lb.png",
+    "x": 599.4,
+    "y": 156.1
+  },
+  {
+    "name": "Lithuania",
+    "code": "lt",
+    "region": "Europe",
+    "flag": "https://flagcdn.com/w80/lt.png",
+    "x": 566.1,
+    "y": 96.9
+  },
+  {
+    "name": "Maldives",
+    "code": "mv",
+    "region": "Asia Pacific",
+    "flag": "https://flagcdn.com/w80/mv.png",
+    "x": 703.3,
+    "y": 241.1
+  },
+  {
+    "name": "Mauritius",
+    "code": "mu",
+    "region": "Africa",
+    "flag": "https://flagcdn.com/w80/mu.png",
+    "x": 659.7,
+    "y": 306.4
+  },
+  {
+    "name": "Mexico",
+    "code": "mx",
+    "region": "Americas",
+    "flag": "https://flagcdn.com/w80/mx.png",
+    "x": 215.3,
+    "y": 184.4
+  },
+  {
+    "name": "Mongolia",
+    "code": "mn",
+    "region": "Asia Pacific",
+    "flag": "https://flagcdn.com/w80/mn.png",
+    "x": 788.3,
+    "y": 120.0
+  },
+  {
+    "name": "Mozambique",
+    "code": "mz",
+    "region": "Africa",
+    "flag": "https://flagcdn.com/w80/mz.png",
+    "x": 598.6,
+    "y": 301.7
+  },
+  {
+    "name": "Nicaragua",
+    "code": "ni",
+    "region": "Americas",
+    "flag": "https://flagcdn.com/w80/ni.png",
+    "x": 263.3,
+    "y": 214.4
+  },
+  {
+    "name": "Nigeria",
+    "code": "ng",
+    "region": "Africa",
+    "flag": "https://flagcdn.com/w80/ng.png",
+    "x": 523.9,
+    "y": 225.0
+  },
+  {
+    "name": "Norway",
+    "code": "no",
+    "region": "Europe",
+    "flag": "https://flagcdn.com/w80/no.png",
+    "x": 523.3,
+    "y": 82.2
+  },
+  {
+    "name": "Panama",
+    "code": "pa",
+    "region": "Americas",
+    "flag": "https://flagcdn.com/w80/pa.png",
+    "x": 275.8,
+    "y": 226.4
+  },
+  {
+    "name": "Paraguay",
+    "code": "py",
+    "region": "Americas",
+    "flag": "https://flagcdn.com/w80/py.png",
+    "x": 337.8,
+    "y": 315.0
+  },
+  {
+    "name": "Peru",
+    "code": "pe",
+    "region": "Americas",
+    "flag": "https://flagcdn.com/w80/pe.png",
+    "x": 291.7,
+    "y": 275.3
+  },
+  {
+    "name": "Portugal",
+    "code": "pt",
+    "region": "Europe",
+    "flag": "https://flagcdn.com/w80/pt.png",
+    "x": 477.2,
+    "y": 140.8
+  },
+  {
+    "name": "R\u00e9union",
+    "code": "re",
+    "region": "Africa",
+    "flag": "https://flagcdn.com/w80/re.png",
+    "x": 654.2,
+    "y": 308.6
+  },
+  {
+    "name": "Rwanda",
+    "code": "rw",
+    "region": "Africa",
+    "flag": "https://flagcdn.com/w80/rw.png",
+    "x": 582.8,
+    "y": 255.3
+  },
+  {
+    "name": "Sao Tome",
+    "code": "st",
+    "region": "Africa",
+    "flag": "https://flagcdn.com/w80/st.png",
+    "x": 518.3,
+    "y": 249.7
+  },
+  {
+    "name": "Slovakia",
+    "code": "sk",
+    "region": "Europe",
+    "flag": "https://flagcdn.com/w80/sk.png",
+    "x": 554.4,
+    "y": 115.0
+  },
+  {
+    "name": "South Africa",
+    "code": "za",
+    "region": "Africa",
+    "flag": "https://flagcdn.com/w80/za.png",
+    "x": 563.6,
+    "y": 334.7
+  },
+  {
+    "name": "Spain",
+    "code": "es",
+    "region": "Europe",
+    "flag": "https://flagcdn.com/w80/es.png",
+    "x": 489.7,
+    "y": 137.8
+  },
+  {
+    "name": "Switzerland",
+    "code": "ch",
+    "region": "Europe",
+    "flag": "https://flagcdn.com/w80/ch.png",
+    "x": 522.8,
+    "y": 120.0
+  },
+  {
+    "name": "Turkey",
+    "code": "tr",
+    "region": "Europe & Middle East",
+    "flag": "https://flagcdn.com/w80/tr.png",
+    "x": 597.8,
+    "y": 141.9
+  },
+  {
+    "name": "UAE",
+    "code": "ae",
+    "region": "Middle East",
+    "flag": "https://flagcdn.com/w80/ae.png",
+    "x": 649.4,
+    "y": 185.0
+  },
+  {
+    "name": "Uganda",
+    "code": "ug",
+    "region": "Africa",
+    "flag": "https://flagcdn.com/w80/ug.png",
+    "x": 589.4,
+    "y": 246.4
+  },
+  {
+    "name": "Ukraine",
+    "code": "ua",
+    "region": "Europe",
+    "flag": "https://flagcdn.com/w80/ua.png",
+    "x": 586.4,
+    "y": 115.8
+  },
+  {
+    "name": "United Kingdom",
+    "code": "gb",
+    "region": "Europe",
+    "flag": "https://flagcdn.com/w80/gb.png",
+    "x": 490.6,
+    "y": 96.4
+  },
+  {
+    "name": "Zambia",
+    "code": "zm",
+    "region": "Africa",
+    "flag": "https://flagcdn.com/w80/zm.png",
+    "x": 577.2,
+    "y": 286.4
+  }
+]

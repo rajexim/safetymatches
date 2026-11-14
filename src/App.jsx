@@ -14,7 +14,6 @@ import TawkToChat from './components/TawkToChat';
 import HomePage from './pages/HomePage';
 import AboutUsPage from './pages/AboutUsPage';
 import OurTeamsPage from './pages/OurTeamsPage';
-import VideosPage from './pages/VideosPage';
 import ContactUsPage from './pages/ContactUsPage';
 import OurClientsPage from './pages/OurClientsPage';
 import OurProductsPage from './pages/OurProductsPage';
@@ -47,9 +46,6 @@ function PageContent({ onOpenRfq }) {
         break;
       case '/our-teams':
         PageComponent = OurTeamsPage;
-        break;
-      case '/videos':
-        PageComponent = VideosPage;
         break;
       case '/contact-us':
         PageComponent = ContactUsPage;

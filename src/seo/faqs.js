@@ -36,7 +36,7 @@ export const HOME_FAQS = [
   },
   {
     q: 'How can international buyers request physical sample kits and factory price quotes?',
-    a: 'You can request a free physical sample kit and CIF/FOB pricing by contacting our export desk directly via email at sales@glovel.in, WhatsApp at +91 99525 38046, or phone at +91 99525 38046. Sample boxes can be shipped via express courier to your destination address.'
+    a: 'You can request a free physical sample kit and CIF/FOB pricing by contacting our export desk directly via email at sales@glovel.in, WhatsApp at +91 99525 38046, or phone at +91 99949 47056. Sample boxes can be shipped via express courier to your destination address.'
   }
 ];
 

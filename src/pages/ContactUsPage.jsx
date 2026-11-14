@@ -3,6 +3,8 @@ import { Mail, Phone, MapPin, Send, Clock, Globe, ShieldCheck, CheckCircle2 } fr
 import { useLocale } from '../i18n/LocaleContext';
 import { submitInquiry } from '../lib/submitInquiry';
 import RecaptchaNotice from '../lib/RecaptchaNotice';
+import { WhatsAppIcon } from '../components/WhatsAppFloat';
+import PageTitleBox from '../components/PageTitleBox';
 
 export default function ContactUsPage({ onOpenRfq }) {
   const { t } = useLocale();
@@ -45,23 +47,15 @@ export default function ContactUsPage({ onOpenRfq }) {
   return (
     <div className="py-12 lg:py-20 bg-slate-50">
       
-      {/* Header */}
-      <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 mb-16">
-        <div className="max-w-3xl">
-          <div className="inline-flex items-center gap-2 px-3 py-1 rounded-full bg-yellow-100 text-yellow-900 border border-yellow-300 text-xs font-semibold mb-4">
-            <Mail className="w-3.5 h-3.5 text-yellow-600" />
-            <span>Glovel Group Export Division</span>
-          </div>
-          <h1 className="text-4xl sm:text-6xl font-extrabold text-slate-900 tracking-tight">
-            {t('contact.title')}
-          </h1>
-          <p className="text-lg text-slate-600 mt-4 leading-relaxed">
-            {t('contact.subtitle')}
-          </p>
-        </div>
-      </div>
+      {/* Centered Page Title Box */}
+      <PageTitleBox
+        badgeIcon={Mail}
+        badgeText="Glovel Group Export Division"
+        title={t('contact.title')}
+        subtitle={t('contact.subtitle')}
+      />
 
-      <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+      <div className="w-full px-4 sm:px-8 lg:px-12 xl:px-16">
         <div className="grid grid-cols-1 lg:grid-cols-12 gap-12">
           
           {/* Contact Details Column */}
@@ -98,24 +92,40 @@ export default function ContactUsPage({ onOpenRfq }) {
               </div>
 
               <div className="flex items-start gap-4">
-                <div className="p-3 rounded-xl bg-yellow-100 border border-yellow-300 text-yellow-700 shrink-0">
-                  <Phone className="w-5 h-5" />
+                <div className="p-3 rounded-xl bg-emerald-100 border border-emerald-300 text-emerald-700 shrink-0">
+                  <WhatsAppIcon className="w-5 h-5" />
                 </div>
                 <div>
-                  <h4 className="text-xs font-bold text-slate-900 uppercase">Direct Export Phone & WhatsApp</h4>
+                  <h4 className="text-xs font-bold text-slate-900 uppercase">Official WhatsApp Desk</h4>
                   <div className="text-xs text-slate-600 mt-1 font-mono leading-relaxed space-y-1">
                     <p>
                       <a
                         href="https://wa.me/919952538046"
                         target="_blank"
                         rel="noopener noreferrer"
-                        className="text-emerald-700 font-semibold hover:underline"
+                        className="text-emerald-700 font-bold hover:underline inline-flex items-center gap-1.5 text-sm"
                       >
                         +91 99525 38046
                       </a>
-                      {' '}(WhatsApp B2B Desk)
+                      <span className="ml-2 text-[11px] bg-emerald-100 text-emerald-800 px-2 py-0.5 rounded font-sans font-semibold">24/7 B2B Export Desk</span>
                     </p>
-                    <p>+91 83448 53164 (Direct Sales)</p>
+                  </div>
+                </div>
+              </div>
+
+              <div className="flex items-start gap-4">
+                <div className="p-3 rounded-xl bg-yellow-100 border border-yellow-300 text-yellow-700 shrink-0">
+                  <Phone className="w-5 h-5" />
+                </div>
+                <div>
+                  <h4 className="text-xs font-bold text-slate-900 uppercase">Direct Export Phone Lines</h4>
+                  <div className="text-xs text-slate-600 mt-1 font-mono leading-relaxed space-y-1">
+                    <p>
+                      <a href="tel:+919994947056" className="text-slate-800 font-semibold hover:underline">
+                        +91 99949 47056
+                      </a>
+                      {' '}(General Inquiries & Calls)
+                    </p>
                     <p>+91 80128 77148 (Export Manager)</p>
                     <p>+91 74180 53337 (Logistics Desk)</p>
                     <p>+91 78450 63338 (Purchase Desk)</p>

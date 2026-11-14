@@ -110,7 +110,7 @@ export default function BlogPostPage({ onOpenRfq }) {
       </article>
 
       {related.length ? (
-        <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 mt-16">
+        <div className="w-full px-4 sm:px-8 lg:px-12 xl:px-16 mt-16">
           <h2 className="text-2xl font-extrabold text-slate-900 mb-6">More from the blog</h2>
           <div className="grid grid-cols-1 md:grid-cols-3 gap-6">
             {related.map((item) => (

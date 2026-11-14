@@ -59,7 +59,7 @@ export const PAGE_SEO = {
       'Paraffin-impregnated kraft paper wax matches engineered for coastal, rainy and high-humidity markets. Models WM, WSM, 5H and Wax Kitchen, up to 1,850 cartons per 20FT FCL. Custom label artwork for private brands.',
     keywords:
       'wax matches manufacturer, moisture proof matches, paraffin wax safety matches, damp proof matchbox, wax matches export africa latin america',
-    image: '/assets/images/products/wax/wax-match-01.png',
+    image: '/assets/images/products/wax/wax-match-04.png',
     type: 'product'
   },
   '/kitchen-matches': {
@@ -77,7 +77,7 @@ export const PAGE_SEO = {
       'Heavy-duty barbeque and fireplace safety matches with 96mm, 170mm and 280mm softwood splints at 3 x 3 mm thickness. Wind-resistant extended burn for charcoal grills, camp fires and log fireplaces.',
     keywords:
       'barbeque matches manufacturer, fireplace matches 280mm, long bbq matchsticks, extra long fireplace matches supplier, charcoal grill matches export',
-    image: '/assets/images/products/barbeque/barbeque-match-01.png',
+    image: '/assets/images/products/barbeque/barbeque-match-06.png',
     type: 'product'
   },
   '/promotional-matches': {
@@ -105,15 +105,6 @@ export const PAGE_SEO = {
     keywords:
       'safety match importers, matchbox distributors worldwide, glovel matches clients, match export testimonials, regional match distributor contract',
     image: '/assets/images/buyers/ISO-CERTIFICATE-SAFETY-MATCHES-LLP.png',
-    type: 'website'
-  },
-  '/videos': {
-    title: 'Factory Tour Videos | Match Production & Container Stuffing',
-    description:
-      'Watch Glovel Matches LLP production line footage: single-stroke ignition and damp-resistance testing, matchbox filling, and 20FT / 40FT High Cube container stuffing at our Sivakasi plant for dispatch via Tuticorin Port.',
-    keywords:
-      'match factory video, safety match production line, container stuffing matches, sivakasi match manufacturing video, match quality testing',
-    image: '/assets/images/hero/banner 4.webp',
     type: 'website'
   },
   '/blog': {
@@ -180,7 +171,7 @@ const PRODUCTS = {
     description:
       'Paraffin-impregnated kraft paper splint matches for coastal, tropical and high-humidity markets. Models WM, WSM, 5H and a 200-stick Wax Kitchen box.',
     material: 'Paraffin-impregnated kraft paper splint, non-toxic strike head',
-    image: '/assets/images/products/wax/wax-match-01.png',
+    image: '/assets/images/products/wax/wax-match-04.png',
     sizes: ['40 x 33 x 12 mm', '43 x 30 x 10 mm', '53 x 37 x 11 mm', '70 x 48 x 22 mm']
   },
   '/kitchen-matches': {
@@ -198,7 +189,7 @@ const PRODUCTS = {
     description:
       'Heavy-duty long matches with 96mm, 170mm and 280mm softwood splints at 3 x 3 mm thickness, giving a wind-resistant extended burn for charcoal grills, camp fires and log fireplaces.',
     material: 'Softwood splint 3 x 3 mm, damp-proofed striker panel',
-    image: '/assets/images/products/barbeque/barbeque-match-01.png',
+    image: '/assets/images/products/barbeque/barbeque-match-06.png',
     sizes: ['110 x 65 x 20 mm', '182 x 63.5 x 18 mm', '290 x 60 x 29 mm']
   },
   '/promotional-matches': {

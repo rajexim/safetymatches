@@ -73,13 +73,6 @@ export const PAGE_SEO_LOCALES = {
       keywords:
         'importateurs allumettes de sûreté, distributeurs allumettes monde, clients glovel matches, témoignages export allumettes, contrat distributeur régional allumettes'
     },
-    '/videos': {
-      title: 'Vidéos Visite Usine | Production Allumettes & Emballage Conteneur',
-      description:
-        'Regardez les images de la ligne de production Glovel Matches LLP : tests d’allumage en un coup et de résistance à l’humidité, remplissage des boîtes, et stuffing conteneurs 20FT / 40FT High Cube à notre usine de Sivakasi pour expédition via le port de Tuticorin.',
-      keywords:
-        'vidéo usine allumettes, ligne production allumettes de sûreté, stuffing conteneur allumettes, vidéo fabrication allumettes sivakasi, tests qualité allumettes'
-    },
     '/blog': {
       title: 'Blog Export Allumettes de Sûreté | Guides Acheteurs & Usine',
       description:
@@ -166,13 +159,6 @@ export const PAGE_SEO_LOCALES = {
         'Glovel Matches LLP suministra fósforos de seguridad a importadores, cadenas de supermercados y distribuidores en África, Europa, Oriente Medio y las Américas. Testimonios de compradores verificados y contratos exclusivos de suministro regional.',
       keywords:
         'importadores fósforos de seguridad, distribuidores cerillas mundo, clientes glovel matches, testimonios exportación fósforos, contrato distribuidor regional fósforos'
-    },
-    '/videos': {
-      title: 'Videos Tour de Fábrica | Producción de Fósforos y Carga de Contenedores',
-      description:
-        'Vea el metraje de la línea de producción de Glovel Matches LLP: pruebas de encendido de un solo golpe y resistencia a la humedad, llenado de cajas, y stuffing de contenedores 20FT / 40FT High Cube en nuestra planta de Sivakasi para despacho vía puerto de Tuticorin.',
-      keywords:
-        'video fábrica fósforos, línea producción fósforos de seguridad, stuffing contenedor fósforos, video fabricación fósforos sivakasi, pruebas calidad fósforos'
     },
     '/blog': {
       title: 'Blog de Exportación de Fósforos | Guías para Compradores',
@@ -261,13 +247,6 @@ export const PAGE_SEO_LOCALES = {
       keywords:
         'importadores fósforos de segurança, distribuidores fósforos mundo, clientes glovel matches, depoimentos exportação fósforos, contrato distribuidor regional fósforos'
     },
-    '/videos': {
-      title: 'Vídeos Tour da Fábrica | Produção de Fósforos e Enchimento de Contêineres',
-      description:
-        'Assista às imagens da linha de produção da Glovel Matches LLP: testes de ignição em um golpe e resistência à umidade, enchimento de caixas, e stuffing de contêineres 20FT / 40FT High Cube em nossa planta de Sivakasi para despacho via porto de Tuticorin.',
-      keywords:
-        'vídeo fábrica fósforos, linha produção fósforos de segurança, stuffing contêiner fósforos, vídeo fabricação fósforos sivakasi, testes qualidade fósforos'
-    },
     '/blog': {
       title: 'Blog de Exportação de Fósforos | Guias para Compradores',
       description:
@@ -355,13 +334,6 @@ export const PAGE_SEO_LOCALES = {
       keywords:
         'مستوردو أعواد ثقاب آمنة, موزعو أعواد ثقاب العالم, عملاء glovel matches, شهادات تصدير أعواد ثقاب, عقد موزع إقليمي أعواد ثقاب'
     },
-    '/videos': {
-      title: 'فيديوهات جولة المصنع | إنتاج أعواد الثقاب وتعبئة الحاويات',
-      description:
-        'شاهد لقطات خط إنتاج Glovel Matches LLP: اختبارات الإشعال بضربة واحدة ومقاومة الرطوبة، تعبئة العلب، وتعبئة حاويات 20FT / 40FT High Cube في مصنعنا بـ Sivakasi للشحن عبر ميناء Tuticorin.',
-      keywords:
-        'فيديو مصنع أعواد ثقاب, خط إنتاج أعواد ثقاب آمنة, تعبئة حاوية أعواد ثقاب, فيديو تصنيع أعواد ثقاب sivakasi, اختبارات جودة أعواد ثقاب'
-    },
     '/blog': {
       title: 'مدونة تصدير أعواد الثقاب الآمنة | أدلة المشترين',
       description:
@@ -415,7 +387,7 @@ export const HOME_FAQS_LOCALES = {
     },
     {
       q: 'Comment les acheteurs internationaux peuvent-ils demander des kits d’échantillons physiques et des devis usine ?',
-      a: 'Vous pouvez demander un kit d’échantillons physiques gratuit et un tarif CIF/FOB en contactant directement notre service export par e-mail à sales@glovel.in, WhatsApp au +91 99525 38046, ou téléphone au +91 99525 38046. Les boîtes d’échantillons peuvent être expédiées par coursier express à votre adresse de destination.'
+      a: 'Vous pouvez demander un kit d’échantillons physiques gratuit et un tarif CIF/FOB en contactant directement notre service export par e-mail à sales@glovel.in, WhatsApp au +91 99525 38046, ou téléphone au +91 99949 47056. Les boîtes d’échantillons peuvent être expédiées par coursier express à votre adresse de destination.'
     }
   ],
 
@@ -450,7 +422,7 @@ export const HOME_FAQS_LOCALES = {
     },
     {
       q: '¿Cómo pueden los compradores internacionales solicitar kits de muestras físicas y cotizaciones de fábrica?',
-      a: 'Puede solicitar un kit de muestras físicas gratuito y precios CIF/FOB contactando directamente a nuestro escritorio de exportación por correo a sales@glovel.in, WhatsApp al +91 99525 38046, o teléfono al +91 99525 38046. Las cajas de muestra pueden enviarse por mensajería exprés a su dirección de destino.'
+      a: 'Puede solicitar un kit de muestras físicas gratuito y precios CIF/FOB contactando directamente a nuestro escritorio de exportación por correo a sales@glovel.in, WhatsApp al +91 99525 38046, o teléfono al +91 99949 47056. Las cajas de muestra pueden enviarse por mensajería exprés a su dirección de destino.'
     }
   ],
 
@@ -485,7 +457,7 @@ export const HOME_FAQS_LOCALES = {
     },
     {
       q: 'Como compradores internacionais podem solicitar kits de amostras físicas e cotações de fábrica?',
-      a: 'Você pode solicitar um kit de amostras físicas gratuito e preços CIF/FOB contactando diretamente nosso escritório de exportação por e-mail em sales@glovel.in, WhatsApp em +91 99525 38046, ou telefone em +91 99525 38046. As caixas de amostra podem ser enviadas por courier expresso para seu endereço de destino.'
+      a: 'Você pode solicitar um kit de amostras físicas gratuito e preços CIF/FOB contactando diretamente nosso escritório de exportação por e-mail em sales@glovel.in, WhatsApp em +91 99525 38046, ou telefone em +91 99949 47056. As caixas de amostra podem ser enviadas por courier expresso para seu endereço de destino.'
     }
   ],
 
@@ -520,7 +492,7 @@ export const HOME_FAQS_LOCALES = {
     },
     {
       q: 'كيف يمكن للمشترين الدوليين طلب مجموعات عينات فعلية وعروض أسعار المصنع؟',
-      a: 'يمكنك طلب مجموعة عينات فعلية مجانية وأسعار CIF/FOB بالتواصل مباشرة مع مكتب التصدير لدينا عبر البريد الإلكتروني sales@glovel.in أو واتساب على +91 99525 38046 أو الهاتف على +91 99525 38046. يمكن شحن علب العينات عبر البريد السريع إلى عنوان وجهتك.'
+      a: 'يمكنك طلب مجموعة عينات فعلية مجانية وأسعار CIF/FOB بالتواصل مباشرة مع مكتب التصدير لدينا عبر البريد الإلكتروني sales@glovel.in أو واتساب على +91 99525 38046 أو الهاتف على +91 99949 47056. يمكن شحن علب العينات عبر البريد السريع إلى عنوان وجهتك.'
     }
   ]
 };

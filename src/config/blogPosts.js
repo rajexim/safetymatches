@@ -157,7 +157,7 @@ export const BLOG_POSTS = [
     date: '2026-06-15',
     dateLabel: 'June 15, 2026',
     category: 'Market Guide',
-    image: '/assets/images/products/wax/wax-match-01.png',
+    image: '/assets/images/products/wax/wax-match-02.png',
     keywords:
       'safety matches supplier uae, dubai matchbox importer, import matches dubai, gcc safety matches wholesale',
     relatedProduct: '/wax-matches',

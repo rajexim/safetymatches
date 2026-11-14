@@ -14,7 +14,7 @@ export default function ContainerCalculator({ onOpenRfq }) {
 
   return (
     <section id="calculator" className="py-20 bg-slate-100/60 relative border-t border-slate-200">
-      <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+      <div className="w-full px-4 sm:px-8 lg:px-12 xl:px-16">
         
         <div className="max-w-3xl mx-auto text-center mb-12">
           <div className="inline-flex items-center gap-2 px-3 py-1 rounded-full bg-orange-100 text-orange-800 border border-orange-300 text-xs font-semibold mb-4">

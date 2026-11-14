@@ -2,8 +2,10 @@
   "version": 1,
   "updatedAt": "2026-08-08T08:23:50.757Z",
   "site": {
-    "phoneDisplay": "+91 99525 38046",
-    "phoneTel": "+919952538046",
+    "phoneDisplay": "+91 99949 47056",
+    "phoneTel": "+919994947056",
+    "whatsappDisplay": "+91 99525 38046",
+    "whatsappTel": "+919952538046",
     "email": "sales@glovel.in",
     "brandTagline": "Factory Direct Export",
     "trustBadge": "Factory Direct Export",
@@ -63,12 +65,12 @@
       "gallery": [
         {
           "src": "/assets/images/products/household/household-match-01.png",
-          "alt": "Red and black printed household safety matchbox open to show 40mm poplar splints with red match heads",
-          "label": "Red & black label, red heads"
+          "alt": "Glovel brand 40-stick red wooden household safety matchbox standing open with red match heads",
+          "label": "Glovel 40 Sticks, red heads"
         },
         {
           "src": "/assets/images/products/household/household-match-02.png",
-          "alt": "VOLCAN 40-unit household safety matchbox in blue, opened to reveal poplar splints with green match heads",
+          "alt": "VOLCAN 40-unit household safety matchbox standing open with green match heads",
           "label": "VOLCAN, green heads"
         },
         {
@@ -93,52 +95,52 @@
         },
         {
           "src": "/assets/images/products/household/household-match-07.png",
-          "alt": "Plain blue private-label household matchbox with a minimal two-square motif and white-headed splints",
+          "alt": "Plain blue private-label household matchbox standing open with white-headed splints",
           "label": "Plain blue private label"
         },
         {
           "src": "/assets/images/products/household/household-match-08.png",
-          "alt": "Red and black household safety matchbox lying open, showing the side friction striker and red-headed poplar splints",
-          "label": "Red & black, side striker"
+          "alt": "Red and black household safety matchbox standing open, showing the top hat character label and red-headed poplar splints",
+          "label": "Red & black, red heads"
         },
         {
           "src": "/assets/images/products/household/household-match-09.png",
-          "alt": "Blue checkerboard household safety matchbox opened to show wooden splints with white match heads",
+          "alt": "Blue checkerboard household safety matchbox standing open with white-headed wooden splints",
           "label": "Blue checkerboard"
         },
         {
           "src": "/assets/images/products/household/household-match-10.png",
-          "alt": "LATIGO household safety matchbox with red horse artwork on blue board, holding 40 blue-headed splints",
+          "alt": "LATIGO household safety matchbox standing open with red horse artwork and 40 blue-headed splints",
           "label": "LATIGO, blue heads"
         },
         {
           "src": "/assets/images/products/household/household-match-11.png",
-          "alt": "Rimi retail-brand household safety matchbox in red with a red honeycomb side striker and red-headed splints",
+          "alt": "Rimi retail-brand household safety matchbox in red standing open with red-headed poplar splints",
           "label": "Rimi retail brand"
         },
         {
           "src": "/assets/images/products/household/household-match-12.png",
-          "alt": "VOLCAN 40-unit household safety matchbox in pale blue, opened to show red-headed poplar splints",
+          "alt": "VOLCAN 40-unit household safety matchbox in blue standing open to show red-headed poplar splints",
           "label": "VOLCAN, red heads"
         },
         {
           "src": "/assets/images/products/household/household-match-13.png",
-          "alt": "VICUNA 40-stick household safety matchbox with yellow label and red-headed wooden splints",
+          "alt": "VICUNA 40-stick household safety matchbox with yellow label standing open to show red-headed wooden splints",
           "label": "VICUNA, yellow label"
         },
         {
           "src": "/assets/images/products/household/household-match-14.png",
-          "alt": "DEPO retail-brand household safety matchbox in red and green, filled with red-headed poplar splints",
+          "alt": "DEPO retail-brand household safety matchbox standing open with red-headed poplar splints",
           "label": "DEPO retail brand"
         },
         {
           "src": "/assets/images/products/household/household-match-15.png",
-          "alt": "Household safety matchbox with yellow forest illustration, holding wooden splints with brown match heads",
+          "alt": "Household safety matchbox with yellow forest illustration standing open to show wooden splints with brown match heads",
           "label": "Forest illustration label"
         },
         {
           "src": "/assets/images/products/household/household-match-16.png",
-          "alt": "Ukrainian-language SIRNYKY household safety matchbox in red, opened to show red-headed poplar splints",
+          "alt": "Ukrainian-language SIRNYKY household safety matchbox in red standing open to show red-headed poplar splints",
           "label": "Ukrainian SIRNYKY label"
         },
         {
@@ -180,15 +182,10 @@
         "Non-splintering burn",
         "Compact pocket packs"
       ],
-      "image": "/assets/images/products/wax/wax-match-01.png",
-      "showcaseImage": "/assets/images/products/wax/wax-match-01.png",
-      "heroImage": "/assets/images/products/wax/wax-match-01.png",
+      "image": "/assets/images/products/wax/wax-match-04.png",
+      "showcaseImage": "/assets/images/products/wax/wax-match-04.png",
+      "heroImage": "/assets/images/products/wax/wax-match-04.png",
       "gallery": [
-        {
-          "src": "/assets/images/products/wax/wax-match-01.png",
-          "alt": "Cerillito El Milagro 50-stick wax safety matchbox, reverse side showing folk-art label, barcode and safety notices",
-          "label": "Cerillito El Milagro, reverse"
-        },
         {
           "src": "/assets/images/products/wax/wax-match-02.png",
           "alt": "Cerillito El Milagro wax safety matchbox standing open, filled with white paraffin kraft splints with red heads",
@@ -205,13 +202,8 @@
           "label": "San Jorge, black heads"
         },
         {
-          "src": "/assets/images/products/wax/wax-match-05.png",
-          "alt": "San Jorge Extra Largos wax safety matchboxes displayed with their printed retail caddy pack",
-          "label": "San Jorge caddy pack"
-        },
-        {
           "src": "/assets/images/products/wax/wax-match-06.png",
-          "alt": "Africa Moto trilingual wax matchbox labelled in French, English and Swahili, with black-headed paraffin splints",
+          "alt": "Africa Moto trilingual wax matchbox standing open with black-headed paraffin splints, labelled in French, English and Swahili",
           "label": "Africa Moto, trilingual"
         },
         {
@@ -221,18 +213,8 @@
         },
         {
           "src": "/assets/images/products/wax/wax-match-08.png",
-          "alt": "Zebra wax safety matchbox with yellow label, opened to show white paraffin splints with black match heads",
+          "alt": "Zebra wax safety matchbox standing open with black-headed paraffin splints, yellow label with galloping zebra artwork",
           "label": "Zebra, black heads"
-        },
-        {
-          "src": "/assets/images/products/wax/wax-match-09.png",
-          "alt": "Cerillito El Milagro wax safety matchbox shown closed, front cover folk-art artwork",
-          "label": "Cerillito El Milagro, closed"
-        },
-        {
-          "src": "/assets/images/products/wax/wax-match-10.png",
-          "alt": "Three Cerillito El Milagro wax matchboxes opened side by side, each filled with red-headed paraffin splints",
-          "label": "Cerillito El Milagro, three-up"
         }
       ]
     },
@@ -259,8 +241,8 @@
         },
         {
           "src": "/assets/images/products/promotional/promotional-match-02.png",
-          "alt": "Vila Hotel promotional matchbox printed with the hotel logo, address and social handles, holding red-headed splints",
-          "label": "Vila Hotel"
+          "alt": "Vila Hotel Salude Serenity Resort promotional matchbox with resort artwork, holding red-headed splints",
+          "label": "Vila Hotel Resort"
         },
         {
           "src": "/assets/images/products/promotional/promotional-match-03.png",
@@ -289,8 +271,8 @@
         },
         {
           "src": "/assets/images/products/promotional/promotional-match-08.png",
-          "alt": "Reethi Faru Resort Maldives promotional matchbox with blue line-drawn crest and blue-headed splints",
-          "label": "Reethi Faru Resort crest"
+          "alt": "Tradition Matches London promotional matchbox with blue line-drawn crest and blue-headed splints",
+          "label": "Tradition Matches London"
         },
         {
           "src": "/assets/images/products/promotional/promotional-match-09.png",
@@ -304,7 +286,7 @@
         },
         {
           "src": "/assets/images/products/promotional/promotional-match-11.png",
-          "alt": "Reethi Faru Resort cream promotional matchbox with sunrise logo and white-headed splints",
+          "alt": "Reethi Faru Resort Maldives cream promotional matchbox standing open with sunrise logo and white-headed splints",
           "label": "Reethi Faru Resort"
         },
         {
@@ -336,8 +318,8 @@
         "Bulk kitchen value box",
         "High friction side strip"
       ],
-      "image": "/assets/images/products/kitchen/kitchen matches 5-msk3x4r1.png",
-      "showcaseImage": "/assets/images/products/kitchen/kitchen matches 5-msk3x4r1.png",
+      "image": "/assets/images/products/kitchen/kitchen-match-01.png",
+      "showcaseImage": "/assets/images/products/kitchen/kitchen-match-01.png",
       "heroImage": "/assets/images/products/kitchen/kitchen-match-01.png",
       "gallery": [
         {
@@ -391,16 +373,6 @@
           "label": "Vicuna, full-length striker"
         },
         {
-          "src": "/assets/images/products/kitchen/kitchen-match-11.png",
-          "alt": "Chispita 240-unit kitchen matchbox marked mas largos y gruesos, filled with red-headed long splints",
-          "label": "Chispita, 240 units"
-        },
-        {
-          "src": "/assets/images/products/kitchen/kitchen-match-12.png",
-          "alt": "El Pipila 200-stick kitchen safety matchbox with green-headed long wooden splints",
-          "label": "El Pipila, 200 sticks"
-        },
-        {
           "src": "/assets/images/products/kitchen/kitchen-match-13.png",
           "alt": "El Pipila 240-stick kitchen safety matchbox made in Mexico, with green-headed long splints",
           "label": "El Pipila, 240 sticks"
@@ -424,10 +396,15 @@
         "Resistant to wind drafts",
         "Premium slide box"
       ],
-      "image": "/assets/images/products/barbeque/barbeque-match-01.png",
-      "showcaseImage": "/assets/images/products/barbeque/barbeque-match-01.png",
-      "heroImage": "/assets/images/products/barbeque/barbeque-match-01.png",
+      "image": "/assets/images/products/barbeque/barbeque-match-06.png",
+      "showcaseImage": "/assets/images/products/barbeque/barbeque-match-06.png",
+      "heroImage": "/assets/images/products/barbeque/barbeque-match-06.png",
       "gallery": [
+        {
+          "src": "/assets/images/products/barbeque/barbeque-match-06.png",
+          "alt": "Alem do Horizonte scouting matchbox with campfire photography and long blue-headed splints",
+          "label": "Alem do Horizonte"
+        },
         {
           "src": "/assets/images/products/barbeque/barbeque-match-01.png",
           "alt": "Energy Clasicos 40-stick barbeque matchbox with blue elephant artwork and long red-headed splints",
@@ -445,18 +422,13 @@
         },
         {
           "src": "/assets/images/products/barbeque/barbeque-match-04.png",
-          "alt": "Urban longa 225 mm barbeque matchbox holding 50 splints, with one 225mm red-headed splint shown alongside",
+          "alt": "Urban longa 225 mm barbeque matchbox holding 50 splints, open box showing red-headed wooden splints",
           "label": "Urban longa 225 mm"
         },
         {
           "src": "/assets/images/products/barbeque/barbeque-match-05.png",
           "alt": "Energy long barbeque matchbox with blue elephant artwork, opened to show red-headed wooden splints",
           "label": "Energy, long box"
-        },
-        {
-          "src": "/assets/images/products/barbeque/barbeque-match-06.png",
-          "alt": "Alem do Horizonte scouting matchbox with campfire photography and long blue-headed splints",
-          "label": "Alem do Horizonte"
         }
       ]
     }

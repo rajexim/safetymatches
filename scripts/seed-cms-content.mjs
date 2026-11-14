@@ -14,8 +14,10 @@ const content = {
   version: 1,
   updatedAt: new Date().toISOString(),
   site: {
-    phoneDisplay: '+91 99525 38046',
-    phoneTel: '+919952538046',
+    phoneDisplay: '+91 99949 47056',
+    phoneTel: '+919994947056',
+    whatsappDisplay: '+91 99525 38046',
+    whatsappTel: '+919952538046',
     email: 'sales@glovel.in',
     brandTagline: 'Sivakasi Factory Direct Export Division',
     trustBadge: 'Sivakasi Factory Direct Export',

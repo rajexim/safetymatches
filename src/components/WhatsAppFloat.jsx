@@ -1,7 +1,7 @@
 import React from 'react';
 import { useContent } from '../content/ContentContext';
 
-function WhatsAppIcon({ className }) {
+export function WhatsAppIcon({ className }) {
   return (
     <svg
       viewBox="0 0 24 24"
@@ -16,8 +16,9 @@ function WhatsAppIcon({ className }) {
 
 export default function WhatsAppFloat() {
   const { content } = useContent();
-  const phoneTel = content?.site?.phoneTel || '+919952538046';
-  const digits = String(phoneTel).replace(/\D/g, '');
+  const whatsappTel = content?.site?.whatsappTel || '+919952538046';
+  const whatsappDisplay = content?.site?.whatsappDisplay || '+91 99525 38046';
+  const digits = String(whatsappTel).replace(/\D/g, '');
   const href = `https://wa.me/${digits}`;
 
   return (
@@ -25,8 +26,8 @@ export default function WhatsAppFloat() {
       href={href}
       target="_blank"
       rel="noopener noreferrer"
-      aria-label="Chat on WhatsApp with Glovel Matches export desk"
-      title="Chat on WhatsApp"
+      aria-label={`Chat on WhatsApp with Glovel Matches export desk (${whatsappDisplay})`}
+      title={`Chat on WhatsApp (${whatsappDisplay})`}
       className="fixed bottom-5 right-5 z-40 flex h-14 w-14 items-center justify-center rounded-full bg-[#25D366] text-white shadow-lg shadow-emerald-900/25 transition-transform hover:scale-105 hover:bg-[#1ebe57] focus:outline-none focus-visible:ring-2 focus-visible:ring-emerald-400 focus-visible:ring-offset-2"
     >
       <WhatsAppIcon className="h-7 w-7" />

@@ -2,6 +2,7 @@ import React from 'react';
 import { Globe, ShieldCheck, CheckCircle2, MapPin, Building, Star, ArrowRight, Quote, HeartHandshake, Award } from 'lucide-react';
 import CLIENTS_DATA from '../config/clients.json';
 import SmartImage from '../components/SmartImage';
+import PageTitleBox from '../components/PageTitleBox';
 
 const REAL_TESTIMONIALS = CLIENTS_DATA.testimonials;
 const BUYER_PHOTO_GALLERY = CLIENTS_DATA.buyers;
@@ -10,23 +11,19 @@ export default function OurClientsPage({ onOpenRfq }) {
   return (
     <div className="py-12 lg:py-20 bg-slate-50">
       
-      {/* Header */}
-      <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 mb-16">
-        <div className="max-w-3xl">
-          <div className="inline-flex items-center gap-2 px-3 py-1 rounded-full bg-amber-100 text-amber-800 border border-amber-300 text-xs font-semibold mb-4">
-            <Globe className="w-3.5 h-3.5 text-amber-600" />
-            <span>Trusted Worldwide • Glovel Matches LLP</span>
-          </div>
-          <h1 className="text-4xl sm:text-6xl font-extrabold text-slate-900 tracking-tight">
+      {/* Centered Page Title Box */}
+      <PageTitleBox
+        badgeIcon={Globe}
+        badgeText="Trusted Worldwide • Glovel Matches LLP"
+        title={
+          <>
             Our Global <span className="flame-gradient-text">Clients & Verified Reviews</span>
-          </h1>
-          <p className="text-lg text-slate-600 mt-4 leading-relaxed">
-            Supplying direct factory safety matches to major importers, supermarket chains, and distributors across Africa, Europe, Middle East, and the Americas.
-          </p>
-        </div>
-      </div>
+          </>
+        }
+        subtitle="Supplying direct factory safety matches to major importers, supermarket chains, and distributors across Africa, Europe, Middle East, and the Americas."
+      />
 
-      <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 space-y-16">
+      <div className="w-full px-4 sm:px-8 lg:px-12 xl:px-16 space-y-16">
 
         {/* 1. Corporate Philosophy • Client Satisfaction Overview Card */}
         <div className="bg-white p-8 sm:p-10 rounded-3xl border border-slate-200 shadow-xs grid grid-cols-1 lg:grid-cols-12 gap-8 items-center">

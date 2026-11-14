@@ -21,7 +21,7 @@ const HOUSEHOLD = [
   ['ZEUS Fosforos de Seguridad 40-stick household matchbox with red-headed poplar splints', 'ZEUS, 40 sticks'],
   ['CHISPITA household safety matchbox in red, holding 45 wooden splints with red match heads', 'CHISPITA, 45 sticks'],
   ['Plain blue private-label household matchbox with a minimal two-square motif and white-headed splints', 'Plain blue private label'],
-  ['Red and black household safety matchbox lying open, showing the side friction striker and red-headed poplar splints', 'Red & black, side striker'],
+  ['Red and black household safety matchbox standing open, showing the top hat character label and red-headed poplar splints', 'Red & black, red heads'],
   ['Blue checkerboard household safety matchbox opened to show wooden splints with white match heads', 'Blue checkerboard'],
   ['LATIGO household safety matchbox with red horse artwork on blue board, holding 40 blue-headed splints', 'LATIGO, blue heads'],
   ['Rimi retail-brand household safety matchbox in red with a red honeycomb side striker and red-headed splints', 'Rimi retail brand'],
@@ -43,9 +43,9 @@ const WAX = [
   ['British American Tobacco Tanzania branded wax matchbox in navy, holding dark paraffin splints with red heads', 'BAT Tanzania private label'],
   ['San Jorge 50-stick wax safety matchbox opened to show white paraffin kraft splints with black match heads', 'San Jorge, black heads'],
   ['San Jorge Extra Largos wax safety matchboxes displayed with their printed retail caddy pack', 'San Jorge caddy pack'],
-  ['Africa Moto trilingual wax matchbox labelled in French, English and Swahili, with black-headed paraffin splints', 'Africa Moto, trilingual'],
+  ['Africa Moto trilingual wax matchbox standing open with black-headed paraffin splints, labelled in French, English and Swahili', 'Africa Moto, trilingual'],
   ['Crown Crane wax safety matchbox with yellow bird artwork, filled with black-headed paraffin kraft splints', 'Crown Crane label'],
-  ['Zebra wax safety matchbox with yellow label, opened to show white paraffin splints with black match heads', 'Zebra, black heads'],
+  ['Zebra wax safety matchbox standing open with black-headed paraffin splints, yellow label with galloping zebra artwork', 'Zebra, black heads'],
   ['Cerillito El Milagro wax safety matchbox shown closed, front cover folk-art artwork', 'Cerillito El Milagro, closed'],
   ['Three Cerillito El Milagro wax matchboxes opened side by side, each filled with red-headed paraffin splints', 'Cerillito El Milagro, three-up']
 ];
@@ -78,13 +78,13 @@ const BARBEQUE = [
 
 const PROMOTIONAL = [
   ['Purple promotional matchbox with a scallop shell motif, standing open with purple-headed splints', 'Scallop shell, purple'],
-  ['Vila Hotel promotional matchbox printed with the hotel logo, address and social handles, holding red-headed splints', 'Vila Hotel'],
+  ['Vila Hotel Salude Serenity Resort promotional matchbox with resort artwork, holding red-headed splints', 'Vila Hotel Resort'],
   ['Bucherer Fine Jewellery navy promotional matchbox with long white-headed splints', 'Bucherer, navy'],
   ['Park Hyatt Sydney promotional matchbox in brown with gold foil lettering and white-headed splints', 'Park Hyatt Sydney'],
   ['Emerald Hotels and Resorts white promotional matchbox standing open with green-headed splints', 'Emerald Hotels & Resorts'],
   ['Hotels by Design promotional matchbox in white listing Goa, Dubai, Bali and Germany, with white-headed splints', 'Hotels by Design'],
   ['The Pub yellow promotional matchbox with a brown striker stripe and yellow-headed splints', 'The Pub'],
-  ['Reethi Faru Resort Maldives promotional matchbox with blue line-drawn crest and blue-headed splints', 'Reethi Faru Resort crest'],
+  ['Tradition Matches London promotional matchbox with blue line-drawn crest and blue-headed splints', 'Tradition Matches London'],
   ['Legends of Fire premium promotional matchbox in gold foil with an ornate oval label, shown closed', 'Legends of Fire, gold foil'],
   ['Amangiri promotional matchbox in sage green with gold foil lettering and brown-headed splints', 'Amangiri'],
   ['Reethi Faru Resort cream promotional matchbox with sunrise logo and white-headed splints', 'Reethi Faru Resort'],
