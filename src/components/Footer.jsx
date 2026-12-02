@@ -62,10 +62,10 @@ export default function Footer({ onOpenRfq }) {
 
             <div className="pt-3">
               <img
-                src="/assets/images/raj-exim-group.png"
-                alt="Raj Exim — We Export Trust"
-                width={630}
-                height={207}
+                src="/assets/images/raj-exim-group.jpg"
+                alt="Raj Exim Consumables India LLP"
+                width={886}
+                height={310}
                 loading="lazy"
                 decoding="async"
                 className="h-auto w-full max-w-[280px] rounded-lg bg-white object-contain object-left"
