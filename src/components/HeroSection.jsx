@@ -116,7 +116,7 @@ export default function HeroSection({ onOpenRfq }) {
         </div>
       </div>
 
-      {/* Trust Badges & Stats Bar */}
+      {/* Trust badge */}
       <div className="w-full bg-slate-100/90 py-5 sm:py-6 border-t border-slate-200">
         <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 space-y-4 sm:space-y-5">
           <div className="flex justify-center">
@@ -132,21 +132,6 @@ export default function HeroSection({ onOpenRfq }) {
                 <ShieldCheck className="w-4 h-4 text-emerald-600" />
                 ISO 9001:2015
               </span>
-            </div>
-          </div>
-
-          <div className="grid grid-cols-3 gap-3 sm:gap-6 max-w-4xl mx-auto bg-white p-3.5 sm:p-5 rounded-2xl border border-slate-200 shadow-2xs text-center">
-            <div>
-              <div className="text-2xl sm:text-3xl lg:text-4xl font-extrabold text-slate-900 font-heading">1.2B+</div>
-              <div className="text-xs sm:text-sm text-slate-600 font-medium mt-0.5">Matches / Year</div>
-            </div>
-            <div>
-              <div className="text-2xl sm:text-3xl lg:text-4xl font-extrabold text-yellow-600 font-heading">52+</div>
-              <div className="text-xs sm:text-sm text-slate-600 font-medium mt-0.5">Export Nations</div>
-            </div>
-            <div>
-              <div className="text-2xl sm:text-3xl lg:text-4xl font-extrabold text-emerald-600 font-heading">0%</div>
-              <div className="text-xs sm:text-sm text-slate-600 font-medium mt-0.5">Damp Failure Rate</div>
             </div>
           </div>
         </div>
