@@ -34,7 +34,7 @@ export default function Footer({ onOpenRfq }) {
             </div>
 
             <p className="text-xs sm:text-sm text-slate-300 leading-relaxed max-w-sm">
-              Glovel Matches LLP (Glovel Group of Companies) is a leading Indian safety match manufacturer & exporter. Delivering high ignition safety matches, wax matches, kitchen matches, and promotional matchbooks to 52+ nations worldwide.
+              Glovel Matches LLP is a leading Indian safety match manufacturer & exporter. Delivering high ignition safety matches, wax matches, kitchen matches, and promotional matchbooks to 52+ nations worldwide.
             </p>
 
             <div className="flex flex-wrap items-center gap-3 pt-2">
@@ -58,6 +58,21 @@ export default function Footer({ onOpenRfq }) {
                 <div className="text-white font-bold">ISO 9001:2015</div>
                 <div>CAPEXIL Member</div>
               </div>
+            </div>
+
+            <div className="pt-3">
+              <img
+                src="/assets/images/raj-exim-group.png"
+                alt="Raj Exim — We Export Trust"
+                width={630}
+                height={207}
+                loading="lazy"
+                decoding="async"
+                className="h-auto w-full max-w-[280px] rounded-lg bg-white object-contain object-left"
+              />
+              <p className="mt-2 text-[11px] sm:text-xs font-bold tracking-[0.14em] text-slate-200">
+                RAJ EXIM GROUP OF COMPANIES
+              </p>
             </div>
           </div>
 
@@ -131,7 +146,7 @@ export default function Footer({ onOpenRfq }) {
         {/* Bottom copyright */}
         <div className="pt-6 sm:pt-8 border-t border-slate-900 flex flex-col sm:flex-row items-center justify-between text-xs text-slate-400 gap-4">
           <div>
-            © {new Date().getFullYear()} <span className="text-white font-bold">Glovel Matches LLP</span> (Glovel Group of Companies). All Rights Reserved.
+            © {new Date().getFullYear()} <span className="text-white font-bold">Glovel Matches LLP</span>. All Rights Reserved.
           </div>
           <div className="flex items-center gap-4 text-slate-400">
             <a href="/llms.txt" target="_blank" className="hover:text-yellow-400 flex items-center gap-1.5">
