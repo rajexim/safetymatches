@@ -28,7 +28,7 @@ export default function WhatsAppFloat() {
       rel="noopener noreferrer"
       aria-label={`Chat on WhatsApp with Glovel Matches export desk (${whatsappDisplay})`}
       title={`Chat on WhatsApp (${whatsappDisplay})`}
-      className="fixed bottom-5 right-5 z-40 flex h-14 w-14 items-center justify-center rounded-full bg-[#25D366] text-white shadow-lg shadow-emerald-900/25 transition-transform hover:scale-105 hover:bg-[#1ebe57] focus:outline-none focus-visible:ring-2 focus-visible:ring-emerald-400 focus-visible:ring-offset-2"
+      className="fixed top-[calc(50%+6px)] right-5 z-40 flex h-14 w-14 items-center justify-center rounded-full bg-[#25D366] text-white shadow-lg shadow-emerald-900/25 transition-transform hover:scale-105 hover:bg-[#1ebe57] focus:outline-none focus-visible:ring-2 focus-visible:ring-emerald-400 focus-visible:ring-offset-2"
     >
       <WhatsAppIcon className="h-7 w-7" />
     </a>
