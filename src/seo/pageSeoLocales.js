@@ -379,7 +379,7 @@ export const HOME_FAQS_LOCALES = {
     },
     {
       q: 'Quelles certifications qualité et normes de conformité chimique vos allumettes respectent-elles ?',
-      a: 'Glovel Matches LLP est certifiée ISO 9001:2015 et membre enregistré de CAPEXIL (Chemicals and Allied Products Export Promotion Council, Govt. of India). Nos allumettes respectent strictement les normes Bureau of Indian Standards (IS 2653) et les réglementations européennes REACH — garantissant zéro afterglow, composition sans plomb et combustion non toxique.'
+      a: 'Glovel Matches LLP est une One Star Export House reconnue par le gouvernement indien et un Authorised Economic Operator (AEO). L’entreprise est aussi certifiée ISO 9001:2015 et membre enregistré de CAPEXIL (Chemicals and Allied Products Export Promotion Council, Govt. of India). Nos allumettes respectent strictement les normes Bureau of Indian Standards (IS 2653) et les réglementations européennes REACH — garantissant zéro afterglow, composition sans plomb et combustion non toxique.'
     },
     {
       q: 'Comment les allumettes sont-elles emballées pour éviter les dommages lors des longs trajets océaniques ?',
@@ -414,7 +414,7 @@ export const HOME_FAQS_LOCALES = {
     },
     {
       q: '¿Qué certificaciones de calidad y normas de cumplimiento químico cumplen sus fósforos?',
-      a: 'Glovel Matches LLP está certificada ISO 9001:2015 y es miembro registrado de CAPEXIL (Chemicals and Allied Products Export Promotion Council, Govt. of India). Nuestros fósforos cumplen estrictamente las normas Bureau of Indian Standards (IS 2653) y las regulaciones europeas REACH — garantizando cero afterglow, composición libre de plomo y combustión no tóxica.'
+      a: 'Glovel Matches LLP es una One Star Export House reconocida por el Gobierno de la India y un Authorised Economic Operator (AEO). La empresa también está certificada ISO 9001:2015 y es miembro registrado de CAPEXIL (Chemicals and Allied Products Export Promotion Council, Govt. of India). Nuestros fósforos cumplen estrictamente las normas Bureau of Indian Standards (IS 2653) y las regulaciones europeas REACH — garantizando cero afterglow, composición libre de plomo y combustión no tóxica.'
     },
     {
       q: '¿Cómo se embalan los fósforos para evitar daños durante largos viajes oceánicos?',
@@ -449,7 +449,7 @@ export const HOME_FAQS_LOCALES = {
     },
     {
       q: 'Quais certificações de qualidade e normas de conformidade química seus fósforos atendem?',
-      a: 'A Glovel Matches LLP é certificada ISO 9001:2015 e membro registrado da CAPEXIL (Chemicals and Allied Products Export Promotion Council, Govt. of India). Nossos fósforos aderem estritamente às normas Bureau of Indian Standards (IS 2653) e às regulamentações europeias REACH — garantindo zero afterglow, composição livre de chumbo e combustão não tóxica.'
+      a: 'A Glovel Matches LLP é uma One Star Export House reconhecida pelo Governo da Índia e uma Authorised Economic Operator (AEO). A empresa também é certificada ISO 9001:2015 e membro registrado da CAPEXIL (Chemicals and Allied Products Export Promotion Council, Govt. of India). Nossos fósforos aderem estritamente às normas Bureau of Indian Standards (IS 2653) e às regulamentações europeias REACH — garantindo zero afterglow, composição livre de chumbo e combustão não tóxica.'
     },
     {
       q: 'Como os fósforos são embalados para evitar danos durante longas viagens oceânicas?',
@@ -484,7 +484,7 @@ export const HOME_FAQS_LOCALES = {
     },
     {
       q: 'ما شهادات الجودة ومعايير الامتثال الكيميائي التي تستوفيها أعوادكم؟',
-      a: 'Glovel Matches LLP حاصلة على شهادة ISO 9001:2015 وعضو مسجّل في CAPEXIL (Chemicals and Allied Products Export Promotion Council, Govt. of India). تلتزم أعوادنا التزاماً صارماً بمعايير Bureau of Indian Standards (IS 2653) ولوائح REACH الأوروبية — مما يضمن انعدام الوهج المتبقي وتركيبة خالية من الرصاص واحتراقاً غير سام.'
+      a: 'Glovel Matches LLP هي One Star Export House معترف بها من حكومة الهند وAuthorised Economic Operator (AEO). الشركة حاصلة أيضاً على شهادة ISO 9001:2015 وعضو مسجّل في CAPEXIL (Chemicals and Allied Products Export Promotion Council, Govt. of India). تلتزم أعوادنا التزاماً صارماً بمعايير Bureau of Indian Standards (IS 2653) ولوائح REACH الأوروبية — مما يضمن انعدام الوهج المتبقي وتركيبة خالية من الرصاص واحتراقاً غير سام.'
     },
     {
       q: 'كيف تُعبَّأ أعواد الثقاب لمنع التلف أثناء الرحلات البحرية الطويلة؟',

@@ -3,6 +3,7 @@ import { Factory } from 'lucide-react';
 import SmartImage from '../components/SmartImage';
 import PageTitleBox from '../components/PageTitleBox';
 import GlobalExportMarkets from '../components/GlobalExportMarkets';
+import ExportCredentials from '../components/ExportCredentials';
 
 export default function AboutUsPage({ onOpenRfq }) {
   return (
@@ -69,6 +70,9 @@ export default function AboutUsPage({ onOpenRfq }) {
                 decoding="async"
                 className="w-full h-auto object-contain rounded-xl"
               />
+            </div>
+            <div className="max-w-[480px] mx-auto mt-4">
+              <ExportCredentials />
             </div>
           </div>
         </div>

@@ -28,7 +28,7 @@ export const HOME_FAQS = [
   },
   {
     q: 'What quality certifications and chemical compliance standards do your matches meet?',
-    a: 'Glovel Matches LLP is ISO 9001:2015 certified and a registered member of CAPEXIL (Chemicals and Allied Products Export Promotion Council, Govt. of India). Our matchsticks strictly adhere to Bureau of Indian Standards (IS 2653) and European REACH chemical safety regulations—ensuring zero afterglow, lead-free composition, and non-toxic combustion.'
+    a: 'Glovel Matches LLP is a Government of India recognised One Star Export House and an Authorised Economic Operator (AEO). The company is also ISO 9001:2015 certified and a registered member of CAPEXIL (Chemicals and Allied Products Export Promotion Council, Govt. of India). Our matchsticks strictly adhere to Bureau of Indian Standards (IS 2653) and European REACH chemical safety regulations—ensuring zero afterglow, lead-free composition, and non-toxic combustion.'
   },
   {
     q: 'How are matches packed to prevent damage during long ocean voyages?',

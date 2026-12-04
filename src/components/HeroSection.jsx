@@ -36,6 +36,7 @@ export default function HeroSection({ onOpenRfq }) {
   }
 
   const slide = banners[currentSlide] || banners[0];
+  const plain = Boolean(slide.plain);
 
   return (
     <section className="relative bg-slate-900 overflow-hidden border-b border-slate-200">
@@ -50,15 +51,20 @@ export default function HeroSection({ onOpenRfq }) {
             loading={idx === 0 ? 'eager' : 'lazy'}
             fetchPriority={idx === 0 ? 'high' : 'low'}
             decoding={idx === 0 ? 'sync' : 'async'}
-            className={`absolute inset-0 w-full h-full object-cover object-center scale-[1.01] transition-opacity duration-700 ${
-              currentSlide === idx ? 'opacity-100 z-10' : 'opacity-0 z-0'
-            }`}
+            className={`absolute inset-0 w-full h-full transition-opacity duration-700 ${
+              b.plain ? 'object-contain' : 'object-cover object-center scale-[1.01]'
+            } ${currentSlide === idx ? 'opacity-100 z-10' : 'opacity-0 z-0'}`}
           />
         ))}
 
-        <div className="absolute inset-0 z-20 bg-gradient-to-t from-slate-950/95 via-slate-950/50 to-slate-900/20 md:bg-gradient-to-r md:from-slate-950/95 md:via-slate-950/65 md:to-transparent" />
+        {!plain && (
+          <div className="absolute inset-0 z-20 bg-gradient-to-t from-slate-950/95 via-slate-950/50 to-slate-900/20 md:bg-gradient-to-r md:from-slate-950/95 md:via-slate-950/65 md:to-transparent" />
+        )}
 
         <div className="relative z-30 w-full h-full flex items-center justify-start">
+          {plain ? (
+            <h1 className="sr-only">{slide.title || slide.alt}</h1>
+          ) : (
           <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 w-full py-10 sm:py-14">
             <div className="text-left max-w-xl lg:max-w-2xl">
               <div className="inline-block px-3.5 py-1 rounded-full bg-yellow-400 text-slate-950 text-xs sm:text-sm font-extrabold uppercase tracking-wider mb-3.5 shadow-sm">
@@ -84,6 +90,7 @@ export default function HeroSection({ onOpenRfq }) {
               </div>
             </div>
           </div>
+          )}
         </div>
 
         <button

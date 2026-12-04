@@ -14,6 +14,14 @@
   },
   "banners": [
     {
+      "id": "banner-safety-matches",
+      "image": "/assets/images/hero/safety-matches-banner.jpg",
+      "plain": true,
+      "title": "Safety Matches",
+      "subtitle": "",
+      "alt": "Branded safety matchboxes in a row beside a lit match, titled Safety Matches"
+    },
+    {
       "id": "banner-1",
       "image": "/assets/images/hero/banner 1.webp",
       "tag": "Sivakasi Factory Direct Export",

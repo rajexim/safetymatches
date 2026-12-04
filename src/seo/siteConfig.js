@@ -78,6 +78,8 @@ export const SITE = {
   },
   port: 'V.O. Chidambaranar Port (Tuticorin VOC Port)',
   certifications: [
+    'Government of India recognised One Star Export House',
+    'Authorised Economic Operator (AEO)',
     'ISO 9001:2015 Quality Management System',
     'CAPEXIL Member (Chemicals and Allied Products Export Promotion Council, Government of India)',
     'Bureau of Indian Standards IS 2653 Safety Match Specification',

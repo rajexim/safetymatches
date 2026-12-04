@@ -5,6 +5,7 @@ import { useContent } from '../content/ContentContext';
 import { useLocale } from '../i18n/LocaleContext';
 import SmartImage from './SmartImage';
 import { WhatsAppIcon } from './WhatsAppFloat';
+import ExportCredentials from './ExportCredentials';
 
 const PRODUCT_TYPES = [
   {
@@ -108,6 +109,7 @@ export default function Navbar({ onOpenRfq }) {
           </div>
 
           <div className="flex items-center gap-2.5 text-xs font-medium flex-wrap">
+            <ExportCredentials variant="header" />
             <a href={`mailto:${site.email || 'sales@glovel.in'}`} className="hover:text-yellow-400 transition-colors flex items-center gap-1.5 bg-slate-800/90 px-3 py-1.5 rounded-lg border border-slate-700 font-sans font-semibold whitespace-nowrap shrink-0">
               <Mail className="w-3.5 h-3.5 text-yellow-400 shrink-0" />
               <span>{site.email || 'sales@glovel.in'}</span>
