@@ -13,22 +13,11 @@ function loadAiChat() {
   return loadPromise;
 }
 
-// The snippet pins the bubble and its window to the right inside its shadow root,
-// and re-renders replace the shadow's <style>, so the override goes in adoptedStyleSheets.
+// Re-renders replace the shadow's <style>, so overrides go in adoptedStyleSheets.
 // While open, the window sits above the sticky header and WhatsApp button (z-50 / z-40).
-const BUBBLE_LEFT_CSS = `
-  .chat-bubble-widget { left: 20px !important; right: auto !important; }
+const BUBBLE_CSS = `
   .chat-bubble-widget:has(.chat-window.expanded) { z-index: 55 !important; }
-  .chat-window {
-    left: 0 !important;
-    right: auto !important;
-    transform-origin: bottom left !important;
-    max-height: calc(100dvh - 40px);
-  }
-  @media (max-width: 480px) {
-    .chat-bubble-widget { left: 12px !important; }
-    .chat-window { width: calc(100vw - 24px) !important; }
-  }
+  .chat-window { max-height: calc(100dvh - 108px); }
 `;
 
 const CHAT_TRANSLATIONS = {
@@ -47,12 +36,12 @@ async function configureBubble() {
   const root = bubble.shadowRoot;
   if (!root || !('adoptedStyleSheets' in root)) return;
   const sheet = new CSSStyleSheet();
-  sheet.replaceSync(BUBBLE_LEFT_CSS);
+  sheet.replaceSync(BUBBLE_CSS);
   root.adoptedStyleSheets = [...root.adoptedStyleSheets, sheet];
 }
 
 /**
- * Cloudflare AI Search chat bubble (bottom-left). Loaded after idle / first
+ * Cloudflare AI Search chat bubble (bottom-right, above WhatsApp). Loaded after idle / first
  * interaction so it stays off the LCP path.
  */
 export default function AiSearchWidgets() {
@@ -99,6 +88,8 @@ export default function AiSearchWidgets() {
         '--search-snippet-primary-color': '#f59e0b',
         '--search-snippet-primary-hover': '#d97706',
         '--chat-bubble-button-size': '56px',
+        '--chat-bubble-button-right': '20px',
+        '--chat-bubble-button-bottom': '88px',
         '--chat-bubble-button-z-index': '40'
       }}
     />

@@ -10,6 +10,7 @@ import Footer from './components/Footer';
 import RfqModal from './components/RfqModal';
 import WhatsAppFloat from './components/WhatsAppFloat';
 import AiSearchWidgets from './components/AiSearchWidgets';
+import ExportCredentials from './components/ExportCredentials';
 
 import HomePage from './pages/HomePage';
 import AboutUsPage from './pages/AboutUsPage';
@@ -98,6 +99,7 @@ function AppShell() {
           <PageContent onOpenRfq={handleOpenRfq} />
         </main>
         <Footer onOpenRfq={handleOpenRfq} />
+        <ExportCredentials variant="side" />
         <AiSearchWidgets />
         <WhatsAppFloat />
 

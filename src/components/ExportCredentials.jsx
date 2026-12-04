@@ -12,6 +12,29 @@ const MARKS = [
 ];
 
 export default function ExportCredentials({ variant = 'card' }) {
+  if (variant === 'side') {
+    return (
+      <aside
+        aria-label="Export credentials"
+        className="fixed left-0 top-1/2 -translate-y-1/2 z-40 flex flex-col gap-1.5 sm:gap-2 rounded-r-xl border border-l-0 border-slate-200 bg-white/95 p-1 sm:p-1.5 shadow-lg shadow-slate-900/15 backdrop-blur"
+      >
+        {MARKS.map((mark) => (
+          <img
+            key={mark.src}
+            src={mark.src}
+            alt={mark.alt}
+            title={mark.label}
+            width={80}
+            height={48}
+            loading="lazy"
+            decoding="async"
+            className="w-11 sm:w-16 lg:w-20 h-auto rounded object-contain"
+          />
+        ))}
+      </aside>
+    );
+  }
+
   if (variant === 'header') {
     return (
       <span className="inline-flex items-center gap-1.5 shrink-0">
