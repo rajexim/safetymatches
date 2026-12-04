@@ -9,7 +9,7 @@ import Navbar from './components/Navbar';
 import Footer from './components/Footer';
 import RfqModal from './components/RfqModal';
 import WhatsAppFloat from './components/WhatsAppFloat';
-import TawkToChat from './components/TawkToChat';
+import AiSearchWidgets from './components/AiSearchWidgets';
 
 import HomePage from './pages/HomePage';
 import AboutUsPage from './pages/AboutUsPage';
@@ -98,7 +98,7 @@ function AppShell() {
           <PageContent onOpenRfq={handleOpenRfq} />
         </main>
         <Footer onOpenRfq={handleOpenRfq} />
-        <TawkToChat />
+        <AiSearchWidgets />
         <WhatsAppFloat />
 
         <RfqModal

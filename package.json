@@ -12,6 +12,7 @@
     "images": "node scripts/optimize-images.mjs"
   },
   "dependencies": {
+    "@cloudflare/ai-search-snippet": "^0.0.43",
     "lucide-react": "^0.475.0",
     "react": "^19.0.0",
     "react-dom": "^19.0.0",

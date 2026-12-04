@@ -6,7 +6,6 @@ import { useLocale } from '../i18n/LocaleContext';
 import SmartImage from './SmartImage';
 import { WhatsAppIcon } from './WhatsAppFloat';
 import ExportCredentials from './ExportCredentials';
-
 const PRODUCT_TYPES = [
   {
     id: 'household',
@@ -149,7 +148,7 @@ export default function Navbar({ onOpenRfq }) {
                 height={48}
                 className="h-10 sm:h-11 xl:h-12 w-auto object-contain rounded-xl border border-slate-200 p-1 group-hover:scale-105 transition-transform bg-white shrink-0 shadow-xs"
               />
-              <div className="shrink-0">
+              <div className="hidden sm:block lg:hidden shrink-0">
                 <div className="flex items-center gap-1.5">
                   <span className="text-base sm:text-lg xl:text-xl font-extrabold tracking-tight text-slate-900 font-heading whitespace-nowrap">GLOVEL MATCHES</span>
                   <span className="text-[10px] sm:text-xs px-1.5 xl:px-2 py-0.5 rounded-md bg-yellow-400 text-slate-950 font-black shadow-xs shrink-0 whitespace-nowrap">LLP</span>
