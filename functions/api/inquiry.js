@@ -1,4 +1,5 @@
 import { connect } from 'cloudflare:sockets'
+import { isMatchProduct, matchProductId } from '../../src/data/matchProducts.js'
 
 const FROM_ADDRESS = 'ecommerce@rajexim.co.in'
 const FROM_NAME = 'Safety Matches Web'
@@ -38,6 +39,9 @@ export async function onRequestPost(context) {
     }
 
     await sendGmail(context.env, inquiry)
+    if (inquiry.source === 'contact' || inquiry.source === 'rfq') {
+      await createGalaxyLead(context.env, inquiry)
+    }
     return json({ ok: true })
   } catch (error) {
     console.error('Inquiry email failed:', error)
@@ -106,8 +110,48 @@ function normalize(body) {
 function validate(inquiry) {
   if (!inquiry.name) return 'Please enter your name.'
   if (!/^[^\s@]+@[^\s@]+\.[^\s@]+$/.test(inquiry.email)) return 'Please enter a valid email address.'
+  if (inquiry.source !== 'subscribe' && !isMatchProduct(inquiry.product)) {
+    return 'Please select a product.'
+  }
   if (!inquiry.message) return 'Please enter your requirements.'
   return ''
+}
+
+async function createGalaxyLead(env, inquiry) {
+  const token = String(env.GALAXY_LEAD_TOKEN || '').trim()
+  if (!token) {
+    console.error('Galaxy lead skipped: GALAXY_LEAD_TOKEN is not set')
+    return
+  }
+
+  try {
+    const res = await fetch('https://galaxy.rajexim.co.in/Website_lead/create', {
+      method: 'POST',
+      headers: {
+        'Content-Type': 'application/json',
+        Accept: 'application/json',
+        'X-Galaxy-Lead-Token': token,
+      },
+      body: JSON.stringify({
+        source: inquiry.source,
+        name: inquiry.name,
+        email: inquiry.email,
+        phone: inquiry.phone,
+        company: inquiry.company,
+        country: inquiry.country,
+        product: inquiry.product,
+        productId: matchProductId(inquiry.product),
+        quantity: inquiry.quantity,
+        message: inquiry.message,
+      }),
+    })
+    const data = await res.json().catch(() => ({}))
+    if (!res.ok || data.ok === false) {
+      console.error('Galaxy lead was not created', res.status, data.result || data.error || '')
+    }
+  } catch (error) {
+    console.error('Galaxy lead request failed', error)
+  }
 }
 
 async function sendGmail(env, inquiry) {

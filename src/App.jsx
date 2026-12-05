@@ -85,7 +85,7 @@ function AppShell() {
   const [selectedProduct, setSelectedProduct] = useState('');
 
   const handleOpenRfq = (productName = '') => {
-    setSelectedProduct(productName || 'Standard Wooden Matches');
+    setSelectedProduct(productName || '');
     setRfqOpen(true);
   };
 

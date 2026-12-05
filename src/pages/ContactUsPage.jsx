@@ -3,6 +3,7 @@ import { Mail, Phone, MapPin, Send, Clock, Globe, ShieldCheck, CheckCircle2 } fr
 import { useLocale } from '../i18n/LocaleContext';
 import { submitInquiry } from '../lib/submitInquiry';
 import RecaptchaNotice from '../lib/RecaptchaNotice';
+import { MATCH_PRODUCTS } from '../data/matchProducts';
 import { WhatsAppIcon } from '../components/WhatsAppFloat';
 import PageTitleBox from '../components/PageTitleBox';
 
@@ -17,6 +18,7 @@ export default function ContactUsPage({ onOpenRfq }) {
     phone: '',
     company: '',
     country: '',
+    product: '',
     message: ''
   });
 
@@ -33,6 +35,7 @@ export default function ContactUsPage({ onOpenRfq }) {
           phone: form.phone,
           company: form.company,
           country: form.country,
+          product: form.product,
           message: form.message
         }
       });
@@ -207,15 +210,43 @@ export default function ContactUsPage({ onOpenRfq }) {
                       />
                     </div>
                     <div>
-                      <label className="block text-xs font-semibold text-slate-700 mb-1">{t('contact.companyCountry')} *</label>
+                      <label className="block text-xs font-semibold text-slate-700 mb-1">{t('contact.company')} *</label>
                       <input
                         type="text"
                         required
-                        placeholder="e.g. Global Supplies, Kenya"
+                        placeholder="e.g. Global Supplies"
+                        value={form.company}
+                        onChange={(e) => setForm({ ...form, company: e.target.value })}
+                        className="w-full bg-slate-50 border border-slate-200 rounded-xl px-4 py-2.5 text-sm text-slate-900 focus:outline-none focus:border-yellow-500 font-medium"
+                      />
+                    </div>
+                  </div>
+
+                  <div className="grid grid-cols-1 sm:grid-cols-2 gap-4">
+                    <div>
+                      <label className="block text-xs font-semibold text-slate-700 mb-1">{t('contact.country')} *</label>
+                      <input
+                        type="text"
+                        required
+                        placeholder="e.g. Kenya"
                         value={form.country}
                         onChange={(e) => setForm({ ...form, country: e.target.value })}
                         className="w-full bg-slate-50 border border-slate-200 rounded-xl px-4 py-2.5 text-sm text-slate-900 focus:outline-none focus:border-yellow-500 font-medium"
                       />
+                    </div>
+                    <div>
+                      <label className="block text-xs font-semibold text-slate-700 mb-1">{t('contact.product')} *</label>
+                      <select
+                        required
+                        value={form.product}
+                        onChange={(e) => setForm({ ...form, product: e.target.value })}
+                        className="w-full bg-slate-50 border border-slate-200 rounded-xl px-4 py-2.5 text-sm text-slate-900 focus:outline-none focus:border-yellow-500 font-medium"
+                      >
+                        <option value="">{t('contact.selectProduct')}</option>
+                        {MATCH_PRODUCTS.map((product) => (
+                          <option key={product.id} value={product.name}>{product.name}</option>
+                        ))}
+                      </select>
                     </div>
                   </div>
 

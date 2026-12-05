@@ -2,14 +2,7 @@ import React, { useEffect, useState } from 'react';
 import { X, Send, CheckCircle2, Flame } from 'lucide-react';
 import { submitInquiry } from '../lib/submitInquiry';
 import RecaptchaNotice from '../lib/RecaptchaNotice';
-
-const PRODUCT_OPTIONS = [
-  'Standard Wooden Matches',
-  'Moisture-Proof Wax Matches',
-  'Eco-Friendly Cardboard Matches',
-  'Extra Long Kitchen Matches',
-  'Custom Promotional Hotel Matchboxes'
-];
+import { MATCH_PRODUCTS, resolveMatchProduct } from '../data/matchProducts';
 
 const VOLUME_OPTIONS = [
   { value: '1 x 20ft Container (FCL)', label: '1 x 20ft Container (FCL)' },
@@ -19,10 +12,7 @@ const VOLUME_OPTIONS = [
 ];
 
 function resolveProduct(name) {
-  const raw = String(name || '').trim();
-  if (!raw) return PRODUCT_OPTIONS[0];
-  const match = PRODUCT_OPTIONS.find((p) => raw.toLowerCase().includes(p.toLowerCase().replace(/ matches$/i, '')) || raw === p);
-  return match || PRODUCT_OPTIONS[0];
+  return resolveMatchProduct(name);
 }
 
 const emptyForm = (product) => ({
@@ -164,14 +154,16 @@ export default function RfqModal({ isOpen, onClose, selectedProductName }) {
                 </div>
 
                 <div>
-                  <label className="block text-xs font-semibold text-slate-700 mb-1">Target Product Line</label>
+                  <label className="block text-xs font-semibold text-slate-700 mb-1">Target Product Line *</label>
                   <select
+                    required
                     value={formData.product}
                     onChange={(e) => setFormData({ ...formData, product: e.target.value })}
                     className="w-full bg-slate-50 border border-slate-200 rounded-xl px-4 py-2.5 text-sm text-slate-900 focus:outline-none focus:border-amber-500 font-medium"
                   >
-                    {PRODUCT_OPTIONS.map((product) => (
-                      <option key={product} value={product}>{product}</option>
+                    <option value="">Select a product</option>
+                    {MATCH_PRODUCTS.map((product) => (
+                      <option key={product.id} value={product.name}>{product.name}</option>
                     ))}
                   </select>
                 </div>
