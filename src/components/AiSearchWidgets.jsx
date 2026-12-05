@@ -45,13 +45,56 @@ const CHAT_TRANSLATIONS = {
   openChatAriaLabel: 'Open Glovel Matches AI assistant'
 };
 
+const WELCOME_MESSAGE =
+  'Hello and welcome to Glovel Matches! I am your AI export assistant. ' +
+  'Ask me about our safety matches, minimum order quantity, packaging, certifications or shipping to your port. ' +
+  'How can I help you today?';
+
+const AUTO_OPEN_DELAY_MS = 5000;
+const AUTO_OPEN_MIN_WIDTH = 1024;
+const AUTO_OPEN_KEY = 'ai-chat-auto-opened';
+
+// chatView is created lazily on first open and is not part of the public API;
+// the package is pinned (0.0.x caret), so this stays stable until a deliberate upgrade.
+function greetIfEmpty(bubble) {
+  const view = bubble.chatView;
+  if (!view || typeof view.setMessages !== 'function' || bubble.getMessages().length) return;
+  view.setMessages([{ id: 'welcome', role: 'assistant', content: WELCOME_MESSAGE, timestamp: Date.now() }]);
+}
+
+function scheduleAutoOpen(bubble) {
+  if (window.innerWidth < AUTO_OPEN_MIN_WIDTH) return;
+  try {
+    if (sessionStorage.getItem(AUTO_OPEN_KEY)) return;
+  } catch {
+    return;
+  }
+  window.setTimeout(() => {
+    const button = bubble.shadowRoot?.querySelector('.bubble-button');
+    if (!button || button.classList.contains('hidden')) return;
+    try {
+      sessionStorage.setItem(AUTO_OPEN_KEY, '1');
+    } catch {}
+    button.click();
+  }, AUTO_OPEN_DELAY_MS);
+}
+
 async function configureBubble() {
   await customElements.whenDefined('chat-bubble-snippet');
   const bubble = document.querySelector('chat-bubble-snippet');
   if (!bubble) return;
   bubble.translations = CHAT_TRANSLATIONS;
   const root = bubble.shadowRoot;
-  if (!root || !('adoptedStyleSheets' in root)) return;
+  if (!root) return;
+
+  root.addEventListener('click', (e) => {
+    if (e.target instanceof Element && e.target.closest('.bubble-button')) {
+      queueMicrotask(() => greetIfEmpty(bubble));
+    }
+  });
+  scheduleAutoOpen(bubble);
+
+  if (!('adoptedStyleSheets' in root)) return;
   const sheet = new CSSStyleSheet();
   sheet.replaceSync(BUBBLE_CSS);
   root.adoptedStyleSheets = [...root.adoptedStyleSheets, sheet];
