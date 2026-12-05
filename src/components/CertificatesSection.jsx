@@ -12,8 +12,8 @@ export default function CertificatesSection() {
           </h2>
         </div>
 
-        <div className="mb-6 sm:mb-8">
-          <ExportCredentials />
+        <div className="mb-6 sm:mb-8 max-w-4xl mx-auto">
+          <ExportCredentials variant="documents" />
         </div>
 
         <div className="p-5 sm:p-6 rounded-2xl bg-white border border-slate-200 shadow-xs grid grid-cols-1 md:grid-cols-3 gap-5 sm:gap-6">

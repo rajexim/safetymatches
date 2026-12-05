@@ -72,7 +72,7 @@ export default function AboutUsPage({ onOpenRfq }) {
               />
             </div>
             <div className="max-w-[480px] mx-auto mt-4">
-              <ExportCredentials />
+              <ExportCredentials variant="documents" />
             </div>
           </div>
         </div>
